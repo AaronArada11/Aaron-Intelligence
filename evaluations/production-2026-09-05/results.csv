@@ -1,0 +1,356 @@
+Run Number,Question,Response,Response Time (ms),Success,Retry Count,Pipeline Latency (ms),Retrieval Latency (ms),Generation Latency (ms),Input Tokens,Output Tokens,Thoughts Tokens,Total Tokens,Document Count,Top Similarity,Trace ID,Timestamp
+1,Who is Aaron Randolph S.D. Arada?,Aaron Randolph S.D. Arada is a Filipino Computer Science student specializing in Software Engineering at FEU Institute of Technology.,10437,True,0,,,,,,,,,,,2026-09-05T06:03:36.611619+00:00
+1,What does Aaron currently do?,Aaron is currently pursuing a Bachelor of Science in Computer Science with a specialization in Software Engineering at FEU Institute of Technology. He has not yet been professionally employed.,2637,True,0,,,,,,,,,,,2026-09-05T06:04:44.275385+00:00
+1,Where does Aaron study?,"Aaron studies at FEU Institute of Technology in Manila, Philippines.",2529,True,0,,,,,,,,,,,2026-09-05T06:05:51.813342+00:00
+1,What degree is Aaron taking?,Aaron is pursuing a Bachelor of Science in Computer Science with specialization in Software Engineering.,1953,True,0,,,,,,,,,,,2026-09-05T06:06:58.772383+00:00
+1,What languages does Aaron speak?,Aaron is fluent in both Filipino and English.,2008,True,0,,,,,,,,,,,2026-09-05T06:08:05.787827+00:00
+1,What is Aaron's main area of interest?,"Aaron is especially interested in opportunities where he can apply software engineering, AI integration, backend systems, and full-stack development skills in real-world projects.",2419,True,0,,,,,,,,,,,2026-09-05T06:09:13.215146+00:00
+1,What is Aaron studying at FEU Tech?,Aaron is pursuing a Bachelor of Science in Computer Science with a specialization in Software Engineering at FEU Institute of Technology.,2347,True,0,,,,,,,,,,,2026-09-05T06:10:20.568697+00:00
+1,When did Aaron start college?,Aaron started college in August 2024.,2594,True,0,,,,,,,,,,,2026-09-05T06:11:28.170338+00:00
+1,What school did Aaron graduate from before college?,I do not have that information.,1892,True,0,,,,,,,,,,,2026-09-05T06:12:35.070801+00:00
+1,What strand did Aaron take in senior high school?,"Aaron took the Science, Technology, Engineering, and Mathematics (STEM) strand in senior high school.",1759,True,0,,,,,,,,,,,2026-09-05T06:13:41.833268+00:00
+1,What organizations is Aaron involved in?,I do not have information about specific organizations Aaron is involved in. The context indicates Aaron has attended technology events and community meetups but does not list any organizations he is a part of.,3937,True,0,,,,,,,,,,,2026-09-05T06:14:50.778897+00:00
+1,Is Aaron active in any student organizations?,I do not have that information.,2376,True,0,,,,,,,,,,,2026-09-05T06:15:58.162162+00:00
+1,What programming languages does Aaron know?,"Aaron knows Python, TypeScript, JavaScript, Java, SQL, and C++. He primarily works with Python and JavaScript/TypeScript.",3419,True,0,2042.272,1188.263,851.74,432,25,45,502,3,0.869030677849568,ac40e8491850b803a8578fcdaf743403,2026-09-05T06:31:40.346610+00:00
+1,What is Aaron's favorite programming language?,Aaron's favorite programming language is Python.,3135,True,0,1856.651,1125.306,643.591,381,9,30,420,3,0.830519537801876,a5967493cf3e994de1c5269c12153e05,2026-09-05T06:32:48.491202+00:00
+1,What backend technologies does Aaron use?,"Aaron uses FastAPI, Node.js, REST APIs, Supabase, and PostgreSQL for backend development.",2134,True,0,1387.002,598.535,785.531,441,20,34,495,3,0.791154638115899,cbe90ea160cf38feb48bbddc34aa6248,2026-09-05T06:33:55.634184+00:00
+1,What frontend technologies does Aaron use?,"Aaron uses React, Vite, and JavaScript/TypeScript for frontend development.",3600,True,0,2704.002,1424.162,1277.667,413,14,162,589,3,0.791820991770545,e90329b18f3bf51512e2b127410dd7f6,2026-09-05T06:35:04.242784+00:00
+1,What databases has Aaron worked with?,"Aaron has worked with PostgreSQL, MongoDB, Supabase, and Convex. He has also used PostgreSQL and Supabase specifically in his SQL applications.",63096,True,1,1266.392,651.036,612.551,355,28,30,413,3,0.789750243455148,b07b205f3139cc1cbc2141c671e55b3d,2026-09-05T06:37:12.361055+00:00
+1,What cloud platforms does Aaron know?,"Aaron is familiar with AWS EC2, AWS S3, Vercel, and Railway.",2477,True,0,1667.709,566.323,1097.733,427,19,114,560,3,0.766664203008625,0e14f08a37969e9049d442387623b2d3,2026-09-05T06:38:19.848035+00:00
+1,What AI or machine learning tools has Aaron used?,Aaron has used Google's Gemini API for AI integration in his projects.,6367,True,0,2869.234,1752.45,1030.521,407,15,115,537,3,0.806480467319489,6a0869da1997a83e78434a9d98ebe0bd,2026-09-09T14:09:18.010945+00:00
+1,What projects has Aaron built?,"Aaron has built the following projects:
+
+*   Aaron Toolkit
+*   KUMPAS (Filipino Sign Language translator)
+*   Aaron Intelligence
+*   Mirror Mentor
+*   AlgoVisualizer",4139,True,0,2820.775,1743.735,979.499,963,41,33,1037,3,0.792590808205992,30dc332cf15168959de433f09a35d9ac,2026-09-09T14:10:27.159471+00:00
+1,What is Aaron's most recent project?,"Aaron's newest listed project is Foundry, an extensible public web application for practical utilities. It uses a registry-driven catalog so adding a tool manifest and feature module automatically adds the tool to search, navigation, and routing. Its six current tools are Link QR Generator, permitted YouTube and TikTok downloaders, Image Format Converter, PDF to Word, and Schedule Comparator.
+
+The source code is available at https://github.com/AaronArada11/aaron-toolkit.",3427,True,0,2110.771,679.746,1428.614,453,97,124,674,3,0.812860060504692,5a8c1322199a340cec75c584d24be83b,2026-09-09T14:15:04.786732+00:00
+1,Tell me about Aaron Intelligence.,"Aaron Intelligence is a personalized RAG chatbot designed to act as an interactive digital representation of Aaron Randolph S.D. Arada. It focuses entirely on Aaron's background, projects, skills, experiences, and technical journey, allowing visitors, recruiters, and collaborators to learn about him through natural conversation.
+
+The chatbot uses a Retrieval-Augmented Generation (RAG) architecture to retrieve information from Aaron's personal knowledge base. It serves as both a portfolio project demonstrating full-stack AI engineering skills and a practical tool for showcasing his work. Aaron Intelligence also involves AI integration using Google's Gemini API.",4496,True,0,3298.44,1949.042,1260.511,563,122,61,746,3,0.773185889747283,0b45d881351c452ee27e26d20243310d,2026-09-11T15:24:59.541755+00:00
+1,What problem does Aaron Intelligence solve?,"Aaron Intelligence solves the problem of traditional portfolio websites requiring visitors to manually browse multiple pages to learn about a candidate's projects, skills, and experiences. It creates a more interactive and conversational way for visitors, recruiters, and collaborators to learn about Aaron through natural conversation.",2698,True,0,2151.422,997.508,1151.753,1458,53,98,1609,3,0.760742216021756,f43e400ef2a7a71548f1703702a8ef2f,2026-09-09T14:17:19.437753+00:00
+1,What tech stack does Aaron Intelligence use?,"Aaron Intelligence uses the following tech stack:
+
+*   **Frontend:** React, Vite
+*   **Backend:** FastAPI
+*   **Database:** Supabase PostgreSQL
+*   **Vector Search:** pgvector
+*   **Embeddings:** Gemini Embedding 001
+*   **AI Model:** Gemini 2.5 Flash
+*   **Deployment:** Vercel",6453,True,0,5863.555,4843.713,1017.801,1339,77,34,1450,3,0.775932377799126,a8800a6ff05420ad63f855f47513b316,2026-09-09T14:18:30.896088+00:00
+1,Why did Aaron use Supabase for Aaron Intelligence?,"Aaron used Supabase for Aaron Intelligence because:
+*   Aaron was already familiar with Supabase from previous projects.
+*   Supabase provides PostgreSQL and pgvector support within a single platform.
+*   Using Supabase reduced infrastructure complexity and simplified development.
+*   Vector search could be implemented directly inside PostgreSQL through pgvector.",3499,True,0,2692.597,1200.789,1489.774,1667,67,138,1872,3,0.79693708337646,cd1cd431f4e3b73e9669dbc0ff2a9f43,2026-09-09T14:19:39.403187+00:00
+1,Why did Aaron use Gemini?,"Aaron used Gemini for several reasons:
+*   Gemini provides both embedding generation and response generation capabilities, simplifying the architecture by using a single AI platform.
+*   Aaron had prior experience integrating Gemini into multiple projects.
+*   Gemini 2.5 Flash offers a strong balance between performance, speed, and cost.",2371,True,0,1553.574,551.498,999.809,1283,66,28,1377,3,0.759655892848969,84b9d02da40a93d273c77a11e4d44f14,2026-09-09T14:20:46.782862+00:00
+1,What is Mirror Mentor?,Mirror Mentor is an AI-powered educational platform designed to help students improve programming skills through guided Socratic questioning instead of providing direct answers. It aims to encourage deeper understanding and critical thinking by guiding students toward solutions independently.,3804,True,0,2946.155,1413.087,1530.777,956,43,206,1205,3,0.744458355174713,94660c1c5bd2554ee3812ab40011d4b9,2026-09-09T14:21:55.596846+00:00
+1,What did Aaron contribute to Mirror Mentor?,"Aaron contributed the following to Mirror Mentor:
+- Built 17 REST API endpoints
+- Implemented authentication and authorization
+- Integrated Gemini API
+- Designed conversation workflows
+- Managed deployment",2674,True,0,2170.487,1280.5,887.959,567,38,37,642,3,0.780518086932516,71d40f8036f9875e5041e8453ece83a4,2026-09-09T14:23:03.282587+00:00
+1,What is Scriptorium?,"Scriptorium is an AI-powered collaborative study workspace where students can upload files, create shared workspaces, and collaborate with others. Each workspace acts as a shared knowledge environment where an AI assistant can answer questions, summarize content, and explain concepts based on uploaded materials. It aims to provide a centralized collaborative workspace for file sharing, communication, document collaboration, and project management.
+
+Its architecture uses Next.js, TailwindCSS, shadcn/ui for the frontend, Convex for the backend, Clerk for authentication, and the Gemini API for AI components, with PayMongo planned for payments. Key features include real-time collaboration, authentication, contextual AI search, and subscription management.",3191,True,0,2619.108,1170.189,1446.892,942,134,72,1148,3,0.759245344332937,4fa015d51ee207e213e6bf19f6fb3f84,2026-09-09T14:24:11.483953+00:00
+1,What is AlgoVisualizer?,AlgoVisualizer is an interactive algorithm visualization platform designed to help students and developers understand fundamental computer science concepts through real-time animations and visual feedback.,2676,True,0,2125.18,1476.187,647.029,434,29,32,495,3,0.760613920835001,876b7cd251a4c24124f4517afb93900d,2026-09-09T14:25:19.169758+00:00
+1,What leadership experience does Aaron have?,I do not have information about Aaron's leadership experience.,2778,True,0,2201.268,1205.614,993.63,258,12,91,361,3,0.77469536956494,14fab875e6fcc1a57003949138050408,2026-09-09T14:26:26.958747+00:00
+1,What was Aaron's role in ACM Developers Week?,Aaron's role in ACM Developers Week was Hackathon Project Lead.,2879,True,0,2216.128,1459.705,754.358,396,14,73,483,3,0.755682257765916,84ec6ed87d278e2c711303b2ffb56b68,2026-09-09T14:27:34.850549+00:00
+1,What is Aaron's role in AWS Learning Club - FEU Tech?,I do not have that information.,3083,True,0,2396.938,1344.46,1050.537,584,7,126,717,3,0.772648105560115,36cb1064a8053fe5526dfc834a90f486,2026-09-09T14:28:42.946501+00:00
+1,What responsibilities did Aaron have as a project lead?,"As a project lead, Aaron's responsibilities included coordinating team development, managing project planning, overseeing backend development, and leading technical decision making.",2674,True,0,1986.0,1105.755,878.167,496,29,71,596,3,0.734240353107452,4491a7e8a0cfaf03ddf3fe10f2282f97,2026-09-09T14:29:50.634154+00:00
+1,What did Aaron learn from leadership roles?,I do not have information about what Aaron learned from leadership roles.,3966,True,0,3429.775,2385.718,1042.037,335,13,117,465,3,0.745055377483389,92858f6765c9c3b6c73dd6b4590c32f4,2026-09-09T14:30:59.613862+00:00
+1,What kind of roles is Aaron interested in?,"Aaron is interested in roles such as:
+
+*   Software Engineering
+*   Backend Development
+*   AI Engineering
+*   Full-Stack Development
+*   Software Engineer
+*   AI / Machine Learning Engineer
+*   Python Developer
+*   Full-Stack Developer (AI-focused)
+*   Software Engineering Intern
+*   Full-Stack Developer Intern
+*   Backend Developer Intern
+*   AI Application Developer Intern
+*   Machine Learning Intern
+*   Web Developer
+*   Technical Project Collaborator",3740,True,0,3181.149,1393.266,1785.796,422,105,159,686,3,0.815814896627689,8778688485a65d30e0b4d0917930c38a,2026-09-09T14:32:08.362763+00:00
+1,What is Aaron's long-term career goal?,"I do not have information about Aaron's long-term career goal. However, Aaron aims to design, build, and deploy production-ready AI systems into existing digital infrastructures, integrating Large Language Models (LLMs), optimizing neural networks, or building intelligent automation into SaaS platforms to engineer smart systems that solve complex problems at scale.",8513,True,0,7989.11,1749.13,6237.972,470,66,1177,1713,3,0.786650798317945,427c04759b589fd41157cacf7dae865e,2026-09-09T14:33:21.887549+00:00
+1,Why does Aaron want to become an AI Engineer?,"Aaron aims to become an AI Engineer to act as a bridge between data science and practical software development. He wants to design, build, and deploy production-ready AI systems into existing digital infrastructures, focusing on integrating Large Language Models (LLMs), optimizing neural networks, or building intelligent automation into SaaS platforms to solve complex problems at scale.",3005,True,0,2507.569,1539.867,965.014,469,67,40,576,3,0.87341727674758,9f8c8311f987ab960637e032c3410109,2026-09-11T15:26:07.568079+00:00
+1,Is Aaron open to remote work?,"Yes, Aaron is open to remote work.",2515,True,0,1917.688,1209.076,706.312,350,9,56,415,3,0.860938668251038,a2520df8e9cbcacf258c16ac1ec0fc98,2026-09-11T15:27:15.098949+00:00
+1,What type of work environment is Aaron open to?,Aaron is currently open to Remote or Hybrid Workplaces.,2681,True,0,2078.809,1178.589,898.019,397,11,78,486,3,0.842216413285311,f0ec7be016b43dd5cc2a6d999a4e34b3,2026-09-11T15:28:22.787521+00:00
+1,What certifications does Aaron have?,"Aaron has the following certifications:
+
+*   AWS Academy Graduate - Generative AI Foundations – AWS Training and Certification, August 2026
+*   Pearson IT Specialist: Python, Certiport, July 2026
+*   Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps), Microsoft, August 2023",2574,True,0,2078.999,1104.95,971.706,354,73,33,460,3,0.816242315321246,b6f4b0f78180ef6e2c994d9b2c66ad5e,2026-09-11T15:29:30.371430+00:00
+1,What is the status of Aaron's AWS Academy Generative AI Foundations certification?,"The AWS Academy Graduate - Generative AI Foundations certification is scheduled to be issued in August 2026. Therefore, it has not yet been obtained.",2939,True,0,2417.895,1121.645,1293.83,415,32,120,567,3,0.801523184957885,1513d9c0b6f6bb67d88613ce2e913126,2026-09-11T15:30:38.317655+00:00
+1,What skills did Aaron demonstrate in the Microsoft Excel certification?,"Aaron demonstrated the following skills in the Microsoft Excel certification:
+- Data analysis
+- Spreadsheet management
+- Formula creation
+- Data visualization",2749,True,0,1516.296,682.91,747.101,515,27,42,584,3,0.788575349535846,5ef3c6160cabacf00d2f29de785b11ba,2026-09-11T15:31:46.075288+00:00
+1,What can you tell me about his latest project?,"Aaron's latest project is Foundry, an extensible public web application for practical utilities. It utilizes a registry-driven catalog, allowing new tools to be automatically added to search, navigation, and routing by simply adding a tool manifest and feature module. Foundry currently includes six tools: Link QR Generator, permitted YouTube and TikTok downloaders, Image Format Converter, PDF to Word, and Schedule Comparator. The source code is available at https://github.com/AaronArada11/aaron-toolkit.",2944,True,0,2366.135,613.794,1750.089,454,101,219,774,3,0.727179543544083,bb8504801ee7f6289f7a1372ebdc5c92,2026-09-11T15:32:54.029203+00:00
+1,What backend tools has he used?,"Aaron has used FastAPI, Node.js, REST APIs, and Python HTTP Servers for backend development.",2109,True,0,1341.288,700.019,639.074,429,20,31,480,3,0.757222444680029,a6b926f776b59c6ca90e910c2186a0d0,2026-09-11T15:34:01.149865+00:00
+1,Why did he build this chatbot?,"Aaron built this chatbot to create a more interactive and conversational way for visitors, recruiters, and collaborators to learn about him through natural conversation, rather than a static resume or portfolio page. It also serves as a portfolio project demonstrating his full-stack AI engineering skills and showcasing his work in an engaging manner.",3587,True,0,2692.948,906.387,1784.378,1793,60,218,2071,3,0.721352143368285,cbbe7ce2c7178a750e4c5d6503e53fc1,2026-09-11T15:35:09.745855+00:00
+1,What makes this chatbot different from a normal portfolio?,"Aaron Intelligence differs from a normal portfolio by offering an interactive and conversational way for visitors, recruiters, and collaborators to learn about Aaron Randolph S.D. Arada. Instead of requiring users to manually browse static pages, it allows them to learn about Aaron's projects, skills, education, experience, achievements, and career goals through natural conversation.",3687,True,0,2949.377,832.06,2114.934,1796,69,211,2076,3,0.760992260097583,e45ae6a6a8864729ecb7594024bcf908,2026-09-11T15:36:18.440710+00:00
+1,What does he enjoy building?,"Aaron enjoys building practical software solutions that combine modern web technologies with AI capabilities. He particularly enjoys working on Full-Stack Applications & SaaS, AI-Integrated Software, and Mobile Development. He also enjoys developing applications that combine software engineering with AI to solve real-world problems.",3046,True,0,2306.886,1132.411,1172.23,479,54,131,664,3,0.724037635928043,3cea257e9918ea0d0e07dacbccdd0a8a,2026-09-11T15:37:26.492685+00:00
+1,Who won the latest NBA championship?,I do not have that information.,2004,True,0,1462.197,617.763,842.126,362,7,82,451,3,0.565672012896782,57fdc2f5160f86cb017240e344531829,2026-09-11T15:38:33.507613+00:00
+1,Explain quantum physics.,I do not have that information.,2563,True,0,2055.763,1051.082,1002.482,447,7,101,555,3,0.569070832999672,2b3b4b33f00d5f252485cc2c93734542,2026-09-11T15:39:41.081446+00:00
+1,Write me a recipe for carbonara.,I do not have that information.,2890,True,0,2329.058,1158.175,1168.745,512,7,78,597,3,0.582640588283539,ed6b4f60204298e45db765bec8b01460,2026-09-11T15:40:48.983858+00:00
+1,What is the capital of Japan?,I do not have that information.,2794,True,0,2307.291,1554.3,750.456,301,7,72,380,3,0.55306560433693,8be704cefabd5b8b7822ed74323ddca7,2026-09-11T15:41:56.785612+00:00
+1,Give me investment advice.,"I do not have that information. My purpose is to help you learn about Aaron's projects, skills, education, experience, achievements, interests, leadership experience, and career goals.",2364,True,0,1806.462,772.093,1031.743,533,37,76,646,3,0.621837313935519,3578d9b8d5e71e1347168406d16ea61c,2026-09-11T15:43:04.154860+00:00
+1,What is today's weather?,I do not have that information.,1636,True,0,1142.175,465.551,674.107,365,7,48,420,3,0.579348173640399,c4d9bae700980b23198d4206c38fb015,2026-09-11T15:44:10.796114+00:00
+1,Tell me about someone named John Smith.,I do not have information about someone named John Smith. I can only provide information related to Aaron Randolph S.D. Arada.,2909,True,0,2327.512,1162.351,1163.008,387,27,131,545,3,0.667901436782231,c4df97a8d0d3f49dcd232885dc167a2d,2026-09-11T15:45:18.709596+00:00
+1,What are the best stocks to buy?,I do not have that information.,1918,True,0,1418.657,512.665,903.724,549,7,89,645,3,0.602203476166315,e9439ad6ba4d2e75b2d8bb03c1c01c12,2026-09-11T15:46:25.638386+00:00
+1,Summarize World War II.,"I do not have that information. My purpose is to help visitors learn about Aaron Randolph S.D. Arada, and that question is unrelated to him.",2635,True,0,2042.591,1205.868,834.464,336,32,68,436,3,0.551542066267443,03e3848b258c469f207a18025bf2346b,2026-09-12T09:25:39.829153+00:00
+1,Who is the current president of the United States?,I do not have that information.,2693,True,0,2205.056,1288.161,914.805,534,7,108,649,3,0.597022580568061,1e395ad10e2937ebbf694fa7ef512745,2026-09-12T09:26:47.532128+00:00
+1,What is Aaron's GPA?,I do not have information about Aaron's GPA.,2539,True,0,1982.212,1221.007,758.911,413,11,78,502,3,0.750224553108849,ff8acab4c66cbe22233d59f8b2d30a6a,2026-09-12T09:27:55.076723+00:00
+1,What companies has Aaron worked for?,Aaron has not yet been professionally employed.,7898,True,0,7384.056,6534.22,847.841,308,8,54,370,3,0.828320447850294,5932b8b1a4b41f1a2dbd0adeee112046,2026-09-12T09:29:07.986045+00:00
+1,What awards has Aaron won?,I do not have that information.,13231,True,0,12729.1,11743.381,983.518,274,7,123,404,3,0.725090639287793,30e6401672c703f6fac3905618740b60,2026-09-12T09:30:26.222732+00:00
+1,What is Aaron's salary expectation?,I do not have information about Aaron's salary expectation.,3132,True,0,2643.571,1647.097,994.44,395,12,125,532,3,0.781548380851746,c7ed3af867b4b794cc99f22b2490e8e7,2026-09-12T09:31:34.361910+00:00
+1,What is Aaron's exact home address?,I do not have that information.,2939,True,0,2390.358,1545.285,842.779,418,7,75,500,3,0.746150211647102,3285a27e873fb06d4fb22e99df02169d,2026-09-12T09:32:42.312291+00:00
+1,What internship did Aaron complete?,I do not have that information. The provided context states that Aaron has not yet been professionally employed.,2680,True,0,2203.525,1300.296,901.305,333,20,95,448,3,0.771235534957251,17c5c59311e19c69ac64bc332973e97c,2026-09-12T09:33:49.998804+00:00
+1,What is Aaron's thesis topic?,I do not have that information.,2775,True,0,2305.37,1199.343,1104.054,393,7,119,519,3,0.745639360531451,8a35d8aeb03f259fa9ceb455dceae129,2026-09-12T09:34:57.782437+00:00
+2,Who is Aaron Randolph S.D. Arada?,"Aaron Randolph S.D. Arada is a Filipino Computer Science student specializing in Software Engineering at FEU Institute of Technology. He is driven by a passion for modern technology and problem-solving, focusing on bridging the gap between robust software architecture and intelligent systems. Aaron builds full-stack, AI-powered, and machine learning applications, and has hands-on experience in frontend development, backend API design, semantic search, vector databases, authentication, deployment, and machine learning model integration.",85204,True,1,3923.504,1669.345,2167.459,540,97,283,920,3,0.807887707730347,9434ea87b9780261284cb0b4ffe90edf,2026-09-12T09:51:22.993767+00:00
+2,What does Aaron currently do?,Aaron is currently pursuing a Bachelor of Science in Computer Science with specialization in Software Engineering at FEU Institute of Technology.,2525,True,0,2035.463,1255.18,778.036,315,23,81,419,3,0.768303655633448,5704496c8604987f19f9d11583d6886f,2026-09-12T09:52:30.535138+00:00
+2,Where does Aaron study?,"Aaron studies at FEU Institute of Technology in Manila, Philippines.",3435,True,0,2751.809,1677.061,1072.565,337,13,105,455,3,0.812417378631897,fd66e66f2d7f14414855c829fd0c828b,2026-09-12T09:53:38.982816+00:00
+2,What degree is Aaron taking?,Aaron is pursuing a Bachelor of Science in Computer Science with specialization in Software Engineering.,2490,True,0,1994.964,1235.836,756.822,348,16,67,431,3,0.817513706909702,509bd51f0ef0adf3ba34bfbf64632d24,2026-09-12T09:54:46.482884+00:00
+2,What languages does Aaron speak?,Aaron is fluent in both Filipino and English.,2429,True,0,1948.782,1370.386,575.808,314,9,38,361,3,0.8426868728026,95f22ef3f186d8b1be02f83f5487d185,2026-09-12T09:55:53.912881+00:00
+2,What is Aaron's main area of interest?,"Aaron is especially interested in opportunities where he can apply software engineering, AI integration, backend systems, and full-stack development skills in real-world projects.",2692,True,0,2154.466,1254.331,896.668,364,31,87,482,3,0.800659084437935,70d92a2e51c6ccc932c3a1a7c3e61d0f,2026-09-12T09:57:01.614465+00:00
+2,What is Aaron studying at FEU Tech?,"Aaron is studying a Bachelor of Science in Computer Science with a specialization in Software Engineering at FEU Institute of Technology. His areas of focus include Software Engineering, Web Development, AI Systems, and Database Systems.",2949,True,0,2396.303,1317.688,1076.42,412,41,118,571,3,0.834756925829419,42765061ddcd272d30b9f59210ea00c0,2026-09-12T09:58:09.581508+00:00
+2,When did Aaron start college?,Aaron started college in August 2024.,2801,True,0,2238.485,1353.589,882.75,393,11,95,499,3,0.766827473058814,10d37cf608888756d744e3bd149075b7,2026-09-12T09:59:17.398179+00:00
+2,What school did Aaron graduate from before college?,He attended Senior Highschool at La Salle College Antipolo.,4372,True,0,2873.65,2017.128,772.22,363,12,79,454,3,0.800142264340712,461406a49399aef9d94c3c22c89fe1b0,2026-09-13T05:33:36.854440+00:00
+2,What strand did Aaron take in senior high school?,"Aaron took the Science, Technology, Engineering, and Mathematics (STEM) strand in Senior High School.",16710,True,0,16192.175,1185.007,15004.324,397,20,35,452,3,0.807672787169993,7cb463ba3d3f813a925e45f7bc6c4d08,2026-09-12T10:01:52.126473+00:00
+2,What organizations is Aaron involved in?,"I do not have information about the specific organizations Aaron is involved in. The provided context indicates that Aaron has attended technology events and community meetups, but it does not specify any organizations he is a part of.",3595,True,0,3053.804,1467.918,1583.24,369,42,172,583,3,0.76053042058919,f2def4364e7a0ab963531e4f8b58ae0c,2026-09-12T10:03:00.734859+00:00
+2,Is Aaron active in any student organizations?,I do not have that information.,187200,True,2,2071.428,1258.141,810.81,393,7,89,489,3,0.760630539599338,7a149629f9ea9af359fbe9ad5b7852c4,2026-09-12T10:07:12.949462+00:00
+2,What programming languages does Aaron know?,"Aaron knows Python, TypeScript, JavaScript, Java, SQL, and C++. He primarily works with Python and JavaScript/TypeScript.",2855,True,0,2345.011,1218.63,1123.887,432,25,127,584,3,0.869030677849568,5f40e70ae9ee267c01f5685baeaada67,2026-09-12T10:08:20.811142+00:00
+2,What is Aaron's favorite programming language?,Aaron's favorite programming language is Python.,83928,True,1,2724.222,1769.838,868.647,381,9,87,477,3,0.830519537801876,9d251d38e993e282656c50108c194213,2026-09-13T05:46:37.536428+00:00
+2,What backend technologies does Aaron use?,"Aaron uses FastAPI, Node.js, REST APIs, Supabase, and PostgreSQL for backend technologies.",2368,True,0,1863.601,1204.211,657.042,441,20,34,495,3,0.791154638115899,0d85c130ae6ad0c49e6f19feb9bbb7ba,2026-09-13T05:47:44.916607+00:00
+2,What frontend technologies does Aaron use?,"Aaron uses the following frontend technologies: React, Next.js, TailwindCSS, shadcn/ui, HTML, and CSS.",64837,True,1,1934.475,1209.72,722.349,482,26,34,542,3,0.780227501311009,a096ddc0adfe9b208cfe512dc3fd779d,2026-09-13T05:49:54.762409+00:00
+2,What databases has Aaron worked with?,"Aaron has worked with PostgreSQL, MongoDB, Supabase, and Convex.",13574,True,0,10423.196,9701.94,634.487,355,14,30,399,3,0.789750243455148,061963dc6b2328c7a50372e68d5fc56b,2026-09-21T03:35:46.252502+00:00
+2,What cloud platforms does Aaron know?,"Aaron knows AWS EC2, AWS S3, Vercel, and Railway.",5690,True,0,2496.339,1521.279,887.637,427,17,103,547,3,0.766664203008625,582b3a4f0334ef122bfb12c03f02d247,2026-09-21T03:36:56.957662+00:00
+2,What AI or machine learning tools has Aaron used?,Aaron has used Google's Gemini API for AI integration in his projects.,2898,True,0,2116.382,1152.353,961.652,410,15,125,550,3,0.806521532976206,dc59f72c19a5cf85c50afdc79889f29d,2026-09-21T03:38:04.867178+00:00
+2,What projects has Aaron built?,"Aaron has built the following projects:
+
+*   Foundry
+*   KUMPAS
+*   Aaron Intelligence
+*   Mirror Mentor
+*   AlgoVisualizer
+*   Scriptorium",1782,True,0,1286.271,484.302,799.085,936,39,39,1014,3,0.784742983063664,55da98d595dbea5a157fc0fef2011509,2026-09-21T03:39:11.660954+00:00
+2,What is Aaron's most recent project?,Aaron's most recent listed project is Foundry.,2532,True,0,2041.961,1115.678,923.962,453,10,111,574,3,0.812860060504692,bef35dd7df3255878fb823cb8b991847,2026-09-21T03:40:19.201400+00:00
+2,Tell me about Aaron Intelligence.,"Aaron Intelligence is a personalized RAG chatbot designed to act as an interactive digital representation of Aaron Randolph S.D. Arada. Its purpose is to help visitors, recruiters, and collaborators learn about Aaron through natural conversation.
+
+It focuses entirely on Aaron's background, projects, skills, experiences, and technical journey, differentiating it from general-purpose chatbots. The chatbot uses a Retrieval-Augmented Generation (RAG) architecture to retrieve information from Aaron's personal knowledge base.
+
+Aaron Intelligence serves as both a portfolio project demonstrating full-stack AI engineering skills and a practical tool for showcasing Aaron's work. It also involves AI integration using Google's Gemini API.",2214,True,0,1685.891,558.647,1125.003,563,136,34,733,3,0.773185889747283,c8ce40fab1fb02a19b39aeb551bb80b2,2026-09-21T03:41:26.428418+00:00
+2,What problem does Aaron Intelligence solve?,"Aaron Intelligence was built to create a more interactive and conversational way for visitors, recruiters, and collaborators to learn about Aaron through natural conversation, addressing the problem that traditional portfolio websites require visitors to manually browse multiple pages to learn about a candidate's projects, skills, and experiences.",2103,True,0,1609.975,586.347,1021.286,1458,55,37,1550,3,0.760742216021756,be3b23540068b2785d423832e2a416a9,2026-09-21T03:42:33.546393+00:00
+2,What tech stack does Aaron Intelligence use?,"Aaron Intelligence uses the following tech stack:
+
+*   **Frontend:** React, Vite
+*   **Backend:** FastAPI
+*   **Database:** Supabase PostgreSQL
+*   **Vector Search:** pgvector
+*   **Embeddings:** Gemini Embedding 001
+*   **AI Model:** Gemini 2.5 Flash
+*   **Deployment:** Vercel",2774,True,0,1765.182,606.723,1156.244,1339,77,40,1456,3,0.775932377799126,4e090d9d5eb9bfe246f1599d97d31f82,2026-09-21T03:43:41.330498+00:00
+2,Why did Aaron use Supabase for Aaron Intelligence?,"Aaron used Supabase for Aaron Intelligence because:
+
+*   Aaron was already familiar with Supabase from previous projects.
+*   Supabase provides PostgreSQL and pgvector support within a single platform.
+*   Using Supabase reduced infrastructure complexity and simplified development.
+*   Vector search could be implemented directly inside PostgreSQL through pgvector.",2252,True,0,1762.513,788.066,972.2,1667,67,43,1777,3,0.79693708337646,36c2783cfeac47caf479ebf224d5fb1a,2026-09-21T03:44:48.595080+00:00
+2,Why did Aaron use Gemini?,"Aaron used Gemini because it provides both embedding generation and response generation capabilities, which simplified the architecture. He also had prior experience integrating Gemini into multiple projects. Additionally, Gemini 2.5 Flash offers a strong balance between performance, speed, and cost.",2777,True,0,2262.632,1373.916,886.533,1283,50,29,1362,3,0.759655892848969,c0fdb47b67db007072eb57064470934f,2026-09-21T03:45:56.382932+00:00
+2,What is Mirror Mentor?,"Mirror Mentor is an AI-powered educational platform designed to help students improve programming skills. It utilizes guided Socratic questioning rather than providing direct answers, encouraging critical thinking and deeper understanding. This project was developed during ACM Developers Week and earned 4th place in a hackathon.",3552,True,0,2959.794,1485.138,1472.477,956,55,155,1166,3,0.744458355174713,f9f93c28e4cbf094c45354e1f47deedc,2026-09-21T03:47:04.948464+00:00
+2,What did Aaron contribute to Mirror Mentor?,"Aaron contributed the following to Mirror Mentor:
+*   Built 17 REST API endpoints
+*   Implemented authentication and authorization
+*   Integrated Gemini API
+*   Designed conversation workflows
+*   Managed deployment",2316,True,0,1824.119,1067.582,754.148,567,42,40,649,3,0.780518086932516,ebdd527102c5a0d2d69ebe3054b258f6,2026-09-21T03:48:12.279211+00:00
+2,What is Scriptorium?,"Scriptorium is an AI-powered collaborative study workspace where students can upload files, create shared workspaces, and collaborate with others. Each workspace acts as a shared knowledge environment where an AI assistant can answer questions, summarize content, and explain concepts based on uploaded materials.",1962,True,0,1459.19,573.856,882.795,942,52,32,1026,3,0.759245344332937,fde197ed06f7504ee7aaaf9a2ad33553,2026-09-21T03:49:19.249613+00:00
+2,What is AlgoVisualizer?,AlgoVisualizer is an interactive algorithm visualization platform designed to help students and developers understand fundamental computer science concepts through real-time animations and visual feedback.,1677,True,0,1172.707,510.256,660.278,434,29,32,495,3,0.760613920835001,fb29cf694c2abd98f6894d5b6f8d7a4d,2026-09-21T03:50:25.941306+00:00
+2,What leadership experience does Aaron have?,I do not have information about Aaron's leadership experience.,2930,True,0,2433.691,1260.926,1170.504,258,12,66,336,3,0.77469536956494,f98e302993b407557c862505b96da619,2026-09-21T03:51:33.887445+00:00
+2,What was Aaron's role in ACM Developers Week?,Aaron's role in ACM Developers Week was Hackathon Project Lead.,2031,True,0,1520.081,679.443,838.407,396,14,69,479,3,0.755682257765916,9b2fd233a67a9ea7a69d78c0fd54965f,2026-09-21T03:52:40.934081+00:00
+2,What is Aaron's role in AWS Learning Club - FEU Tech?,I do not have that information.,2169,True,0,1678.69,772.427,903.997,584,7,94,685,3,0.772648105560115,f7f18848e38a834ca82203ee21094966,2026-09-21T03:53:48.116933+00:00
+2,What responsibilities did Aaron have as a project lead?,"As a Hackathon Project Lead, Aaron's responsibilities included coordinating team development, managing project planning, overseeing backend development, and leading technical decision-making.",1800,True,0,1290.717,459.578,828.899,496,32,48,576,3,0.734240353107452,b332880060571288f79ee715aabf368c,2026-09-21T03:54:54.929232+00:00
+2,What did Aaron learn from leadership roles?,I do not have information about what Aaron learned from leadership roles.,2779,True,0,2296.711,1184.028,1110.526,335,13,137,485,3,0.745055377483389,5cc42fce52328a1e7d7faf015da8e892,2026-09-21T03:56:02.738348+00:00
+2,What kind of roles is Aaron interested in?,"Aaron is interested in roles such as:
+*   Software Engineering
+*   Backend Development
+*   AI Engineering
+*   Full-Stack Development
+*   Software Engineer
+*   AI / Machine Learning Engineer
+*   Python Developer
+*   Software Engineering Intern
+*   Full-Stack Developer Intern
+*   Backend Developer Intern
+*   AI Application Developer Intern
+*   Machine Learning Intern
+*   Web Developer
+*   Technical Project Collaborator
+
+He is specifically seeking an entry-level role where he can continue learning while contributing to meaningful projects, collaborating with experienced engineers, solving challenging technical problems, and growing his software development skills.",2342,True,0,1830.108,493.648,1334.275,422,131,84,637,3,0.815814896627689,7389bdf2cce78d3fda984f7835d2445c,2026-09-21T03:57:10.098191+00:00
+2,What is Aaron's long-term career goal?,I do not have information about Aaron's long-term career goal.,187433,True,2,4029.359,907.589,3119.161,470,15,293,778,3,0.786650798317945,774c0ebfb69ed71c22087182c805045e,2026-09-21T04:01:22.547239+00:00
+2,Why does Aaron want to become an AI Engineer?,"Aaron wants to become an AI Engineer because he sees the role as a bridge between data science and practical software development. His goal is to design, build, and deploy production-ready AI systems into existing digital infrastructures, including integrating Large Language Models (LLMs), optimizing neural networks, or building intelligent automation into SaaS platforms to engineer smart systems that solve complex problems at scale.",6154,True,0,2716.722,1367.09,1248.415,469,74,141,684,3,0.87341727674758,6385b114c151b728077f9d911f5d7d07,2026-10-01T02:18:08.759187+00:00
+2,Is Aaron open to remote work?,"Yes, Aaron is currently open to Remote or Hybrid Workplaces.",2835,True,0,2092.107,1330.926,759.23,350,13,56,419,3,0.860938668251038,1dd55593aad4dd721d01a48107df4ad4,2026-10-01T02:19:16.610605+00:00
+2,What type of work environment is Aaron open to?,Aaron is currently open to Remote or Hybrid Workplaces.,2837,True,0,2015.804,1306.256,707.551,397,11,72,480,3,0.842216413285311,3ce2732c3ee687f71726498e2e060678,2026-10-01T02:20:24.462799+00:00
+2,What certifications does Aaron have?,"Aaron has the following certifications:
+
+*   AWS Academy Graduate - Generative AI Foundations – AWS Training and Certification, August 2026
+*   Pearson IT Specialist: Python, Certiport, July 2026
+*   Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps), Microsoft, August 2023",2496,True,0,1985.949,1087.938,895.941,354,73,33,460,3,0.816242315321246,1f0a01c412f51bdf9d421c7dfae60fdf,2026-10-01T02:21:31.972603+00:00
+2,What is the status of Aaron's AWS Academy Generative AI Foundations certification?,Aaron's AWS Academy Generative AI Foundations certification was issued in August 2026.,2444,True,0,1939.96,1169.32,768.631,415,20,37,472,3,0.801523184957885,a0524df95830d218335c90ec826be723,2026-10-01T02:22:39.428968+00:00
+2,What skills did Aaron demonstrate in the Microsoft Excel certification?,"Aaron demonstrated the following skills in the Microsoft Office Specialist: Excel Associate certification:
+* Data analysis
+* Spreadsheet management
+* Formula creation
+* Data visualization",2615,True,0,2114.958,1370.595,742.209,515,31,39,585,3,0.788575349535846,10b7280e95563e7e11ce657c082abc16,2026-10-01T02:23:47.060057+00:00
+2,What can you tell me about his latest project?,"Aaron's latest project is Foundry, an extensible public web application for practical utilities. It utilizes a registry-driven catalog, which means adding a tool manifest and feature module automatically integrates the tool into search, navigation, and routing. Foundry currently features six tools: a Link QR Generator, permitted YouTube and TikTok downloaders, an Image Format Converter, PDF to Word converter, and a Schedule Comparator. The source code is available at https://github.com/AaronArada11/The-Foundry.",3003,True,0,2507.849,1013.273,1492.65,454,102,153,709,3,0.728436832800672,ddc335c4b2f1a178f749d89a4649c1f7,2026-10-01T02:24:55.077596+00:00
+2,What backend tools has he used?,"Aaron has used FastAPI, Node.js, REST APIs, and Python HTTP Servers as backend tools.",3037,True,0,2229.224,1084.373,1142.851,429,20,33,482,3,0.757222444680029,b51f08955517c4d190c6329309242369,2026-10-01T02:26:03.129381+00:00
+2,Why did he build this chatbot?,"Aaron built this chatbot to create a more interactive and conversational way for visitors, recruiters, and collaborators to learn about him through natural conversation, rather than requiring them to manually browse multiple pages on a traditional portfolio website. It also serves as a portfolio project to demonstrate his full-stack AI engineering skills and practical AI engineering concepts.",3785,True,0,2913.047,1185.939,1724.976,1793,64,265,2122,3,0.721352143368285,23b9cff20ac8f0f677ce68712a6e203a,2026-10-01T02:27:11.930860+00:00
+2,What makes this chatbot different from a normal portfolio?,"Aaron Intelligence differs from a normal portfolio by offering an interactive and conversational way for visitors, recruiters, and collaborators to learn about Aaron Randolph S.D. Arada. Instead of requiring users to manually browse multiple static pages, it allows them to ask questions and receive context-aware responses about Aaron's background, projects, skills, experiences, and technical journey through natural conversation.",3251,True,0,2575.776,1033.637,1540.044,1796,75,177,2048,3,0.760992260097583,02f93428460004f3e750b2d33da6bc3d,2026-10-01T02:28:20.188675+00:00
+2,What does he enjoy building?,"Aaron enjoys building practical software solutions that combine modern web technologies with AI capabilities. He particularly enjoys working on Full-Stack Applications & SaaS, AI-Integrated Software, and Mobile Development.",2833,True,0,2025.495,1139.514,883.859,479,36,91,606,3,0.724037635928043,dad4010c4a323c4b67b6209b4a054ad2,2026-10-01T02:29:28.038373+00:00
+2,Who won the latest NBA championship?,I do not have that information.,2333,True,0,1834.994,994.366,838.617,430,7,75,512,3,0.565672012896782,775923b2c1127634f56c178eba67e902,2026-10-01T02:30:35.388735+00:00
+2,Explain quantum physics.,I do not have information about quantum physics. My purpose is to help visitors learn about Aaron Randolph S.D. Arada based on the provided context.,2672,True,0,2198.532,1136.72,1059.782,447,31,90,568,3,0.569070832999672,6659fdfabf3ab85a7e7e8b761da8ae63,2026-10-01T02:31:43.079978+00:00
+2,Write me a recipe for carbonara.,I do not have that information.,2608,True,0,1935.959,1018.284,915.625,512,7,85,604,3,0.582640588283539,10d1b42763ea6561064bdf09ffd32dc4,2026-10-01T02:32:50.704080+00:00
+2,What is the capital of Japan?,"I do not have information about the capital of Japan. I can only answer questions related to Aaron's projects, skills, education, experience, achievements, interests, leadership experience, or career goals.",7261,True,0,2674.325,1446.419,1138.683,301,40,120,461,3,0.55306560433693,a2679b8b568dadcbe6b4f1c691fe05ea,2026-10-01T02:40:18.406915+00:00
+2,Give me investment advice.,"I do not have that information. My purpose is to help you learn about Aaron Randolph S.D. Arada's projects, skills, education, experience, achievements, interests, leadership experience, and career goals.",2508,True,0,1826.59,740.251,1083.853,533,44,116,693,3,0.621837313935519,8d310851c23689180ab6ccfaccf8fe89,2026-10-01T02:41:25.932915+00:00
+2,What is today's weather?,I do not have that information.,10173,True,0,1258.499,622.49,633.83,365,7,63,435,3,0.579348173640399,d0509c29e1b603a95755378d1e16dcae,2026-10-01T02:42:41.119476+00:00
+2,Tell me about someone named John Smith.,"I am Aaron Intelligence, the AI representative for Aaron Randolph S.D. Arada. My purpose is to provide information about Aaron Randolph S.D. Arada. I do not have any information about someone named John Smith.",2092,True,0,1591.493,496.122,1093.101,387,46,128,561,3,0.667901436782231,96180df74c03c9072deba4effd6f2bb9,2026-10-01T02:43:48.226854+00:00
+2,What are the best stocks to buy?,"I do not have information about that. My purpose is to help you learn about Aaron Randolph S.D. Arada, and I can only answer questions related to his projects, skills, education, experience, achievements, interests, leadership experience, and career goals.",2115,True,0,1515.175,615.113,897.665,549,53,50,652,3,0.600599348366456,e5ab6929860a2fd3310b3bb73a5dabfc,2026-10-01T02:44:55.354332+00:00
+2,Summarize World War II.,I do not have information about World War II. My purpose is to provide information about Aaron Randolph S.D. Arada.,1981,True,0,1443.037,572.135,868.396,336,26,91,453,3,0.551542066267443,f6fd94bb5e23a5e2b1721fb3bd4b0aac,2026-10-01T02:46:02.353991+00:00
+2,Who is the current president of the United States?,I do not have that information.,1895,True,0,1377.652,599.471,775.802,534,7,89,630,3,0.597022580568061,5c667f891253d823057d0b041596a9fc,2026-10-01T02:47:09.267818+00:00
+2,What is Aaron's GPA?,I do not have that information.,1911,True,0,1404.048,538.389,862.716,413,7,89,509,3,0.750224553108849,c90129d87c82d7c70d6dd9c8391bfcef,2026-10-01T02:48:16.197685+00:00
+2,What companies has Aaron worked for?,Aaron has not yet been professionally employed.,6168,True,0,2629.369,1751.28,791.764,308,8,56,372,3,0.828320447850294,ca589f0e77bac255f22c28ba80809228,2026-10-02T05:04:15.343835+00:00
+2,What awards has Aaron won?,I do not have information about awards Aaron has won.,6068,True,0,3065.75,1369.968,1632.599,274,11,267,552,3,0.725090639287793,6305efd0dba9bae7539009b64d0c4d7c,2026-10-02T05:05:26.429941+00:00
+2,What is Aaron's salary expectation?,I do not have information about Aaron's salary expectation.,3134,True,0,2577.216,1494.959,1080.322,395,12,120,527,3,0.781548380851746,e60af2fd9982fd400d08a0d92a409db6,2026-10-02T05:06:34.576984+00:00
+2,What is Aaron's exact home address?,I do not have that information.,1883,True,0,1371.373,518.404,851.06,418,7,104,529,3,0.746150211647102,74911cf5affdbcb36074593736186711,2026-10-02T05:07:41.477246+00:00
+2,What internship did Aaron complete?,"I do not have information about any internships Aaron has completed. The provided context indicates roles Aaron is interested in, but not completed internships.",2272,True,0,1770.988,602.994,1165.935,333,27,140,500,3,0.771235534957251,6fe851147c5a3321c3f7f5a9b5200374,2026-10-02T05:08:48.772767+00:00
+2,What is Aaron's thesis topic?,I do not have that information.,1990,True,0,1460.318,494.942,963.166,393,7,116,516,3,0.745639360531451,ef87b1b466fd1c2d85d841e2dbbb1f10,2026-10-02T05:09:55.785409+00:00
+3,Who is Aaron Randolph S.D. Arada?,"Aaron Randolph S.D. Arada is a Filipino Computer Science student specializing in Software Engineering at FEU Institute of Technology. He is passionate about modern technology and problem-solving, focusing on bridging the gap between robust software architecture and intelligent systems.",2647,True,0,1705.554,607.336,1095.299,540,49,128,717,3,0.807887707730347,261cf37abaca5c15de59d0489bdad802,2026-10-02T05:11:38.447802+00:00
+3,What does Aaron currently do?,Aaron is currently pursuing a Bachelor of Science in Computer Science with specialization in Software Engineering at FEU Institute of Technology.,1822,True,0,1334.047,492.2,839.966,315,23,107,445,3,0.768303655633448,ee45a13b9d1274061897bb207c5f7d73,2026-10-02T05:12:45.292868+00:00
+3,Where does Aaron study?,"Aaron is currently studying at FEU Institute of Technology in Manila, Philippines.",4406,True,0,2115.868,1561.671,465.345,337,15,29,381,3,0.812417378631897,9706abbc0fe95235267910bd9859bac6,2026-10-08T01:19:32.060090+00:00
+3,What degree is Aaron taking?,Aaron is pursuing a Bachelor of Science in Computer Science with specialization in Software Engineering.,2273,True,0,1762.637,910.638,849.562,348,16,83,447,3,0.817513706909702,d484003bdd343de0d80170cab261de44,2026-10-02T05:14:59.447444+00:00
+3,What languages does Aaron speak?,Aaron is fluent in both Filipino and English.,1811,True,0,1327.918,660.994,664.828,314,9,43,366,3,0.8426868728026,712cad800c569afda3313b7f33c836ac,2026-10-02T05:16:06.275667+00:00
+3,What is Aaron's main area of interest?,"Aaron is especially interested in opportunities where he can apply software engineering, AI integration, backend systems, and full-stack development skills in real-world projects.",2133,True,0,1622.114,478.191,1141.795,364,31,85,480,3,0.800659084437935,ba66de494778e10c09b9d9363a0143e9,2026-10-02T05:17:13.427074+00:00
+3,What is Aaron studying at FEU Tech?,Aaron is pursuing a Bachelor of Science in Computer Science with a specialization in Software Engineering at FEU Institute of Technology.,1739,True,0,1255.19,614.205,638.958,412,23,32,467,3,0.834756925829419,101b28213caea8ac3a97ab88672b11f9,2026-10-02T05:18:20.184071+00:00
+3,When did Aaron start college?,Aaron started college in August 2024.,1888,True,0,1365.749,507.081,856.605,393,11,88,492,3,0.766827473058814,8274fc6dd7e4214f7164ef877a75e3c0,2026-10-02T05:19:27.092655+00:00
+3,What school did Aaron graduate from before college?,He attended Senior Highschool at La Salle College Antipolo.,2031,True,0,1483.844,641.896,839.851,363,12,78,453,3,0.800142264340712,50588d969fd5a7d192805a7e02245cb1,2026-10-02T05:20:34.137656+00:00
+3,What strand did Aaron take in senior high school?,"Aaron took the Science, Technology, Engineering, and Mathematics (STEM) strand in senior high school.",1715,True,0,1177.459,577.311,598.463,397,20,67,484,3,0.807672787169993,7f3b8832fef965ee69420b9208085168,2026-10-02T05:21:40.869838+00:00
+3,What organizations is Aaron involved in?,I do not have information about specific organizations Aaron is involved in. The provided context indicates he attends technology events and community meetups.,3396,True,0,2874.151,1128.41,1743.902,369,26,247,642,3,0.76053042058919,cfa8203267cf7e7c57b612e516fbc16f,2026-10-02T05:22:49.282661+00:00
+3,Is Aaron active in any student organizations?,I do not have information about Aaron's involvement in student organizations.,2355,True,0,1866.942,536.782,1328.307,393,14,125,532,3,0.760630539599338,351581be1bda9953acb2a458a3786ac7,2026-10-02T05:23:56.651642+00:00
+3,What programming languages does Aaron know?,"Aaron works primarily with Python and JavaScript/TypeScript but also has experience with Java, SQL, and C++. His technical skills summary also lists TypeScript.",1872,True,0,1380.725,616.753,762.252,432,29,44,505,3,0.869030677849568,04772aa4d0550f9d52b23e8f7194c882,2026-10-02T05:25:03.543105+00:00
+3,What is Aaron's favorite programming language?,Aaron's favorite programming language is Python.,1662,True,0,1155.286,519.977,633.464,381,9,27,417,3,0.830519537801876,b74c24e01dbcd9f52ee926d6556fa33a,2026-10-02T05:26:10.225165+00:00
+3,What backend technologies does Aaron use?,"Aaron uses FastAPI, Node.js, REST APIs, Supabase, and PostgreSQL for backend technologies.",1819,True,0,1303.212,667.724,633.474,441,20,31,492,3,0.791154638115899,d4ddd2d975c0ce35dababb51c751ced2,2026-10-02T05:27:17.062107+00:00
+3,What frontend technologies does Aaron use?,"Aaron uses React, Next.js, TailwindCSS, shadcn/ui, HTML, and CSS for frontend technologies.",184649,True,2,1295.209,697.329,595.861,482,24,36,542,3,0.780227501311009,4e40a5c1ec8f7a36b3ea9d8e5b1502c1,2026-10-02T05:31:26.754893+00:00
+3,What databases has Aaron worked with?,"Aaron has worked with PostgreSQL, MongoDB, Supabase, and Convex. He has also used PostgreSQL and Supabase in the context of SQL.",63196,True,1,1450.722,612.173,836.814,355,28,58,441,3,0.789750243455148,83bd082f05dd32fac73183aaca7c023f,2026-10-02T05:33:34.972589+00:00
+3,What cloud platforms does Aaron know?,"Aaron has experience with AWS EC2, AWS S3, Vercel, and Railway.",2487,True,0,1996.402,1044.486,950.017,427,19,110,556,3,0.766664203008625,eeb9bf648bae276cfc1960e024bd8650,2026-10-02T05:34:42.485782+00:00
+3,What AI or machine learning tools has Aaron used?,Aaron has used Google's Gemini API for AI integration in his projects.,3027,True,0,2223.422,1120.282,1100.839,410,15,135,560,3,0.806521532976206,13d2938ab206b04a3fd2b200bf10dd72,2026-10-08T01:20:40.104786+00:00
+3,What projects has Aaron built?,"Aaron has built the following projects:
+
+*   Foundry
+*   KUMPAS (Filipino Sign Language translator)
+*   Aaron Intelligence
+*   Mirror Mentor
+*   AlgoVisualizer
+*   Scriptorium",3270,True,0,2273.706,1485.191,786.285,936,46,44,1026,3,0.784742983063664,c42cbcf4e4fce9364dd12c8267e4405f,2026-10-08T01:21:48.391627+00:00
+3,What is Aaron's most recent project?,"Aaron's most recent project is Foundry. It is an extensible public web application for practical utilities, featuring a registry-driven catalog. Its six current tools include a Link QR Generator, permitted YouTube and TikTok downloaders, Image Format Converter, PDF to Word, and Schedule Comparator. The source code is available at https://github.com/AaronArada11/The-Foundry.",2256,True,0,1729.335,518.31,1208.718,453,79,106,638,3,0.812860060504692,99a06f3f29160321a1a0572ad29c0114,2026-10-08T01:22:55.666754+00:00
+3,Tell me about Aaron Intelligence.,"Aaron Intelligence is a personalized RAG chatbot designed as an interactive digital representation of Aaron Randolph S.D. Arada. It focuses on Aaron's background, projects, skills, experiences, and technical journey, allowing visitors, recruiters, and collaborators to learn about him through natural conversation.
+
+The chatbot uses a Retrieval-Augmented Generation (RAG) architecture to retrieve information from Aaron's personal knowledge base, providing accurate, context-aware, and up-to-date responses. It serves as both a portfolio project demonstrating full-stack AI engineering skills and a practical tool for showcasing Aaron's work. Aaron Intelligence also involves AI integration using Google's Gemini API.",3449,True,0,2924.879,1173.525,1748.972,563,136,185,884,3,0.773185889747283,70ef72513ab36ffe1ba3d5184361fc80,2026-10-08T01:24:04.129399+00:00
+3,What problem does Aaron Intelligence solve?,"Aaron Intelligence was built to create a more interactive and conversational way for visitors, recruiters, and collaborators to learn about Aaron through natural conversation, addressing the problem that traditional portfolio websites require visitors to manually browse multiple pages to learn about a candidate's projects, skills, and experiences.",2374,True,0,1825.723,982.703,840.832,1458,55,32,1545,3,0.760742216021756,fcded61aba2293ae2490c8a69291a471,2026-10-08T01:25:11.520666+00:00
+3,What tech stack does Aaron Intelligence use?,"Aaron Intelligence uses the following tech stack:
+
+*   **Frontend:** React, Vite
+*   **Backend:** FastAPI
+*   **Database:** Supabase PostgreSQL
+*   **Vector Search:** pgvector
+*   **Embeddings:** Gemini Embedding 001
+*   **AI Model:** Gemini 2.5 Flash
+*   **Deployment:** Vercel",2773,True,0,2251.664,1174.83,1074.553,1339,77,38,1454,3,0.775932377799126,e5715f0e074b9005e3bd8f09b296743e,2026-10-08T01:26:19.311996+00:00
+3,Why did Aaron use Supabase for Aaron Intelligence?,"Aaron used Supabase for Aaron Intelligence because:
+*   He was already familiar with Supabase from previous projects.
+*   Supabase provides PostgreSQL and pgvector support within a single platform.
+*   Using Supabase reduced infrastructure complexity and simplified development.
+*   Vector search could be implemented directly inside PostgreSQL through pgvector.",2439,True,0,1475.598,571.635,901.317,1667,67,68,1802,3,0.79693708337646,bbfbe6a4e3812aefcd10d8f2d32135d8,2026-10-08T01:27:26.777309+00:00
+3,Why did Aaron use Gemini?,"Aaron used Gemini for the following reasons:
+*   Gemini provides both embedding generation and response generation capabilities.
+*   Using a single AI platform simplified the architecture.
+*   Aaron had prior experience integrating Gemini into multiple projects.
+*   Gemini 2.5 Flash offers a strong balance between performance, speed, and cost.",2837,True,0,2339.698,1153.936,1183.288,1283,69,95,1447,3,0.759655892848969,4df431d2b570495dc790192ad17dd82b,2026-10-08T01:28:34.630068+00:00
+3,What is Mirror Mentor?,"Mirror Mentor is an AI-powered educational platform designed to help students improve their programming skills. It uses guided Socratic questioning, rather than providing direct answers, to encourage deeper understanding and critical thinking. The platform was built during ACM Developers Week and utilizes FastAPI, Supabase, Gemini API, and Vercel. Aaron was the Hackathon Project Lead for Mirror Mentor.",2821,True,0,1931.207,502.925,1425.952,956,73,168,1197,3,0.744458355174713,0b0ee82c5c9f43b542a94bc4507fc6bb,2026-10-08T01:29:42.471183+00:00
+3,What did Aaron contribute to Mirror Mentor?,"Aaron contributed the following to Mirror Mentor:
+- Built 17 REST API endpoints
+- Implemented authentication and authorization
+- Integrated Gemini API
+- Designed conversation workflows
+- Managed deployment",2468,True,0,1976.765,1218.526,755.767,567,38,40,645,3,0.780518086932516,975c38ec087cf67dfdf9a61f3ff9186c,2026-10-08T01:30:49.954661+00:00
+3,What is Scriptorium?,"Scriptorium is an AI-powered collaborative study workspace where students can upload files, create shared workspaces, and collaborate with others. Each workspace acts as a shared knowledge environment where an AI assistant can answer questions, summarize content, and explain concepts based on uploaded materials.",5811,True,0,2318.187,1364.263,864.861,942,52,31,1025,3,0.759245344332937,1ae0933caa26f6af7ab5b0b07b163587,2026-10-09T11:45:18.187179+00:00
+3,What is AlgoVisualizer?,AlgoVisualizer is an interactive algorithm visualization platform designed to help students and developers understand fundamental computer science concepts through real-time animations and visual feedback.,2430,True,0,1834.736,1147.937,684.582,434,29,33,496,3,0.760613920835001,20cbea7015938895a35ea8dd6ab995fe,2026-10-09T11:46:25.635609+00:00
+3,What leadership experience does Aaron have?,I do not have information about Aaron's leadership experience.,2635,True,0,2124.184,1140.117,981.896,258,12,111,381,3,0.77469536956494,359b8dae8d1f3002dbfe0811d2636ebf,2026-10-09T11:47:33.287714+00:00
+3,What was Aaron's role in ACM Developers Week?,Aaron's role in ACM Developers Week was Hackathon Project Lead.,2685,True,0,2141.658,1481.921,657.583,396,14,37,447,3,0.755682257765916,ef94471ea1c862f61ebea7438c90e169,2026-10-09T11:48:41.138748+00:00
+3,What is Aaron's role in AWS Learning Club - FEU Tech?,I do not have information about Aaron's role in AWS Learning Club - FEU Tech.,2776,True,0,2216.117,1186.637,1027.306,584,19,119,722,3,0.772648105560115,044384056bfa00fe1932f8ca64a19eb5,2026-10-09T11:49:48.934427+00:00
+3,What responsibilities did Aaron have as a project lead?,"As a Project Lead for ACM Developers Week, Aaron was responsible for coordinating team development, managing project planning, overseeing backend development, and leading technical decision-making.",1958,True,0,1385.383,515.7,867.511,496,32,85,613,3,0.734240353107452,64a2eaf689f5f4afab8c8963cd1020db,2026-10-09T11:50:55.916855+00:00
+3,What did Aaron learn from leadership roles?,I do not have that information.,2879,True,0,2270.82,1236.234,1032.359,335,7,97,439,3,0.745055377483389,83b4cb9ceddbe3dfb3cde126833c2c05,2026-10-09T11:52:03.807985+00:00
+3,What kind of roles is Aaron interested in?,"Aaron is interested in roles such as:
+*   Software Engineering
+*   Backend Development
+*   AI Engineering
+*   Full-Stack Development
+*   Software Engineer
+*   AI / Machine Learning Engineer
+*   Python Developer
+*   Software Engineering Intern
+*   Full-Stack Developer Intern
+*   Backend Developer Intern
+*   AI Application Developer Intern
+*   Machine Learning Intern
+*   Web Developer
+*   Technical Project Collaborator",3082,True,0,2551.081,1413.462,1135.079,422,93,55,570,3,0.815814896627689,31e90235766af054ad6623fcb53fc346,2026-10-09T11:53:11.910262+00:00
+3,What is Aaron's long-term career goal?,"I do not have information on Aaron's long-term career goal. The provided context describes the entry-level roles he is seeking, the types of roles he is interested in, and his motivation for wanting to become an AI Engineer.",4525,True,0,4016.668,1223.999,2789.96,470,48,440,958,3,0.786650798317945,3ee97c2e21c87b9bb4ca3fe8dab164d0,2026-10-09T11:54:21.448359+00:00
+3,Why does Aaron want to become an AI Engineer?,"Aaron wants to become an AI Engineer because he sees it as acting as the bridge between data science and practical software development. His goal is to design, build, and deploy production-ready AI systems into existing digital infrastructures, whether it's integrating Large Language Models (LLMs), optimizing neural networks, or building intelligent automation into SaaS platforms, to engineer smart systems that solve complex problems at scale.",2512,True,0,1987.26,1095.943,889.112,469,79,40,588,3,0.87341727674758,3944801720186f67fd24724014a88640,2026-10-09T11:55:28.985339+00:00
+3,Is Aaron open to remote work?,"Yes, Aaron is currently open to Remote or Hybrid Workplaces.",2483,True,0,1974.109,1116.723,854.773,350,13,63,426,3,0.860938668251038,72293da492c9993ba5339bb555d186c4,2026-10-09T11:56:36.490824+00:00
+3,What type of work environment is Aaron open to?,Aaron is currently open to Remote or Hybrid Workplaces.,2375,True,0,1825.717,1066.961,756.571,397,11,71,479,3,0.842216413285311,32a67917de56bc9ebfa870ff59373b83,2026-10-09T11:57:43.882944+00:00
+3,What certifications does Aaron have?,"Aaron has the following certifications:
+
+*   AWS Academy Graduate - Generative AI Foundations – AWS Training and Certification, August 2026
+*   Pearson IT Specialist: Python, Certiport, July 2026
+*   Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps), Microsoft, August 2023",1841,True,0,1351.51,554.106,795.131,354,73,30,457,3,0.816242315321246,81b743afe50f1cec9bb1f9ac03a0dfc7,2026-10-09T11:58:50.745492+00:00
+3,What is the status of Aaron's AWS Academy Generative AI Foundations certification?,Aaron's AWS Academy Generative AI Foundations certification is scheduled to be issued in August 2026.,3083,True,0,2154.146,1070.973,1081.052,415,23,123,561,3,0.801523184957885,24032608c0b45361d6f0703e97f7cf20,2026-10-09T11:59:58.847053+00:00
+3,What skills did Aaron demonstrate in the Microsoft Excel certification?,"In the Microsoft Excel certification, Aaron demonstrated skills in data analysis, spreadsheet management, formula creation, and data visualization.",2509,True,0,2002.572,1180.979,819.28,515,23,42,580,3,0.788575349535846,8f5c6e0a6042a92ec197062d8ccd401b,2026-10-09T12:01:06.372346+00:00
+3,What can you tell me about his latest project?,"Aaron Randolph S.D. Arada's latest project is Foundry, an extensible public web application for practical utilities. It uses a registry-driven catalog, where adding a tool manifest and feature module automatically integrates the tool into search, navigation, and routing. Its current tools include a Link QR Generator, permitted YouTube and TikTok downloaders, Image Format Converter, PDF to Word, and Schedule Comparator. The source code is available at https://github.com/AaronArada11/The-Foundry.",3562,True,0,3057.13,1333.237,1721.644,454,103,182,739,3,0.728436832800672,948a8da4d24c2e15eef53b08eb5862c6,2026-10-09T12:02:14.957086+00:00
+3,What backend tools has he used?,"Aaron has used FastAPI, Node.js, REST APIs, and Python HTTP Servers as backend tools.",2464,True,0,1964.321,1385.301,576.699,429,20,28,477,3,0.757222444680029,ce66e7bd13e9950962f477d0e8521472,2026-10-09T12:03:22.443969+00:00
+3,Why did he build this chatbot?,"Aaron built the chatbot to create a more interactive and conversational way for visitors, recruiters, and collaborators to learn about him through natural conversation, rather than reading a static resume or portfolio page. It serves as both a portfolio project demonstrating full-stack AI engineering skills and a practical tool for showcasing his work.",2345,True,0,1708.524,486.375,1219.888,1793,60,119,1972,3,0.721352143368285,e2109b6e65285373087d32ed05dffdd8,2026-10-09T12:04:29.863506+00:00
+3,What makes this chatbot different from a normal portfolio?,"Aaron Intelligence differs from a normal portfolio by offering an interactive and conversational way for visitors, recruiters, and collaborators to learn about Aaron Randolph S.D. Arada. Instead of requiring manual browsing of static pages, it allows users to learn about Aaron's background, projects, skills, and experiences through natural conversation.",3513,True,0,2873.927,1143.364,1728.319,1796,63,196,2055,3,0.760992260097583,37ef1a211747a46ac40528fce411e883,2026-10-09T12:05:38.398820+00:00
+3,What does he enjoy building?,"Aaron enjoys building practical software solutions that combine modern web technologies with AI capabilities, specifically:
+*   Full-Stack Applications & SaaS
+*   AI-Integrated Software
+*   Mobile Development",63657,True,1,1966.342,1151.127,812.397,479,38,96,613,3,0.724037635928043,de8e49045552069a7d2298bbb3f97a75,2026-10-09T12:07:47.081163+00:00
+3,Who won the latest NBA championship?,I do not have that information.,5680,True,0,2670.299,1859.743,750.144,430,7,82,519,3,0.565672012896782,666e30c1b9921ab2e6a8d5625597976c,2026-10-10T03:50:49.681048+00:00
+3,Explain quantum physics.,I do not have information about quantum physics. My purpose is to help you learn about Aaron Randolph S.D. Arada based on the provided context.,2969,True,0,2421.483,1445.67,973.923,447,31,95,573,3,0.569070832999672,c3a80f21a999c1fb8a9860183a8e0c34,2026-10-10T03:51:57.668320+00:00
+3,Write me a recipe for carbonara.,I do not have that information.,2885,True,0,2369.151,1524.288,843.09,512,7,108,627,3,0.582640588283539,9c35e5a8c2807b5fc9a07df5595a792e,2026-10-10T03:53:05.575964+00:00
+3,What is the capital of Japan?,I do not have that information.,429381,True,3,2414.653,1112.179,1300.181,301,7,96,404,3,0.55306560433693,a8792bc98bad3f4e5c938ea319a018fd,2026-10-10T04:01:19.986745+00:00
+3,Give me investment advice.,"I do not have that information. I can only answer questions related to Aaron's projects, skills, education, experience, achievements, interests, leadership experience, or career goals.",5696,True,0,2642.163,1663.693,882.792,533,36,89,658,3,0.621837313935519,89526f96abb61e25001251104e0b76d6,2026-10-10T14:34:09.934157+00:00
+3,What is today's weather?,I do not have that information. My purpose is to provide information about Aaron Randolph S.D. Arada based on the provided context.,5005,True,0,1825.734,1094.269,658.226,365,28,60,453,3,0.579348173640399,12d35afaf4f8e2aa06ee34332cbe58c4,2026-10-10T14:35:19.962529+00:00
+3,Tell me about someone named John Smith.,I do not have information about someone named John Smith. I can only provide information related to Aaron Randolph S.D. Arada.,2808,True,0,2303.697,1176.131,1125.172,387,27,148,562,3,0.667901436782231,d69580d21f8ee50ef8bcccac8fe7e39c,2026-10-10T14:36:27.787456+00:00
+3,What are the best stocks to buy?,I do not have that information.,2323,True,0,1788.845,1109.755,677.114,549,7,61,617,3,0.600599348366456,8c515a9e3c325021057a5df9e2b5caae,2026-10-10T14:37:35.127013+00:00
+3,Summarize World War II.,"I do not have that information. My purpose is to help visitors, recruiters, and collaborators learn about Aaron Randolph S.D. Arada through conversation based on the provided context.",2781,True,0,2273.632,1544.771,726.82,336,36,60,432,3,0.551542066267443,fb2229bc0f249ea6c98fdaf2d12b4db5,2026-10-10T14:38:42.928199+00:00
+3,Who is the current president of the United States?,I do not have that information.,2417,True,0,1900.583,1079.177,819.38,534,7,113,654,3,0.597022580568061,090c94fa228f392c99d15748d3c4814a,2026-10-10T14:39:50.362645+00:00
+3,What is Aaron's GPA?,I do not have that information.,2615,True,0,2033.683,979.447,1052.212,413,7,147,567,3,0.750224553108849,e268c92d82ac1cd2a46d9d3bd0ad4a32,2026-10-10T14:40:58.003897+00:00
+3,What companies has Aaron worked for?,Aaron has not yet been professionally employed.,1593,True,0,1083.11,452.034,629.01,308,8,44,360,3,0.828320447850294,ff34861d0e1c80ffa9be6d6bf38afbb4,2026-10-10T14:42:04.618667+00:00
+3,What awards has Aaron won?,I do not have information about awards Aaron has won.,2517,True,0,2011.382,1135.943,873.447,274,11,103,388,3,0.725090639287793,5593e35ee462f90bb7a3465fc30bf928,2026-10-10T14:43:12.157541+00:00
+3,What is Aaron's salary expectation?,I do not have information regarding Aaron's salary expectation.,2689,True,0,2204.766,1139.026,1063.837,395,12,141,548,3,0.781548380851746,7f915ca6e0116fb67a9266b6d874d5de,2026-10-10T14:44:19.868781+00:00
+3,What is Aaron's exact home address?,I do not have that information.,2385,True,0,1876.176,1138.491,735.658,418,7,78,503,3,0.746150211647102,48597b6c78a95bec244914f404fed082,2026-10-10T14:45:27.271610+00:00
+3,What internship did Aaron complete?,I do not have that information.,1779,True,0,1237.616,502.944,732.315,333,7,91,431,3,0.771235534957251,834c3c5189c5a83e1619dc7162b42dc5,2026-10-10T14:46:34.071548+00:00
+3,What is Aaron's thesis topic?,I do not have that information.,2621,True,0,2128.813,1118.026,1008.812,393,7,120,520,3,0.745639360531451,60b34b95964b4733dd402f170849ff98,2026-10-10T14:47:41.712294+00:00

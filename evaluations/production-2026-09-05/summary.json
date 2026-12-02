@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-10-10T14:47:41.727675+00:00",
+  "workbook": "/Users/aaronarada/Code/Projects/Aaron Intelligence (AI)/evaluations/aaron_intelligence_chatbot_eval.xlsx",
+  "client_mode": "HTTP https://www.aaronarada.tech/chat",
+  "configured_runs": 3,
+  "questions_per_run": 65,
+  "expected_questions": 195,
+  "attempted_questions": 195,
+  "completed_questions": 195,
+  "remaining_questions": 0,
+  "success_count": 195,
+  "failure_count": 0,
+  "success_rate": 1.0,
+  "failure_rate": 0.0,
+  "retry_count": 15,
+  "average_response_time_ms": 10270.913,
+  "median_response_time_ms": 2692.0,
+  "p95_response_time_ms": 30625.8,
+  "average_answer_length": 168.39,
+  "total_runtime_ms": 917495,
+  "total_runtime_seconds": 917.495,
+  "langfuse_metrics": {
+    "context_characters": {
+      "total": 282651.0,
+      "average": 1544.540984,
+      "count": 183
+    },
+    "document_count": {
+      "total": 549.0,
+      "average": 3.0,
+      "count": 183
+    },
+    "generation_latency_ms": {
+      "total": 204044.742,
+      "average": 1114.99859,
+      "count": 183
+    },
+    "input_tokens": {
+      "total": 101575.0,
+      "average": 555.054645,
+      "count": 183
+    },
+    "output_tokens": {
+      "total": 6130.0,
+      "average": 33.497268,
+      "count": 183
+    },
+    "pipeline_latency_ms": {
+      "total": 430289.602,
+      "average": 2351.309301,
+      "count": 183
+    },
+    "refused": {
+      "total": 0.0,
+      "average": 0.0,
+      "count": 183
+    },
+    "retrieval_latency_ms": {
+      "total": 224252.928,
+      "average": 1225.425836,
+      "count": 183
+    },
+    "thoughts_tokens": {
+      "total": 17939.0,
+      "average": 98.027322,
+      "count": 183
+    },
+    "top_similarity": {
+      "total": 137.498039,
+      "average": 0.751355,
+      "count": 183
+    },
+    "total_tokens": {
+      "total": 125644.0,
+      "average": 686.579235,
+      "count": 183
+    }
+  },
+  "observability": {
+    "instrumented_response_count": 183,
+    "median_pipeline_latency_ms": 2078.809,
+    "p95_pipeline_latency_ms": 3416.642,
+    "median_retrieval_latency_ms": 1139.026,
+    "p95_retrieval_latency_ms": 1752.333,
+    "median_generation_latency_ms": 901.317,
+    "p95_generation_latency_ms": 1748.465,
+    "average_input_tokens": 555.055,
+    "average_output_tokens": 33.497,
+    "average_total_tokens": 686.579,
+    "total_input_tokens": 101575,
+    "total_output_tokens": 6130,
+    "total_tokens": 125644
+  },
+  "configuration": {
+    "delay_seconds": 65.0,
+    "run_delay_seconds": 100.0,
+    "max_retries": 4,
+    "backoff_initial_seconds": 60.0,
+    "backoff_max_seconds": 900.0,
+    "timeout_seconds": 120.0
+  }
+}
