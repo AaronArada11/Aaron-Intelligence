@@ -1,10 +1,200 @@
 # Project Recency
 
-Aaron's most recent listed project is Foundry.
+Aaron's newest listed projects are Takal and Peel (completed December 2026), followed by CORSA (November–December 2026), Are You Cooked (October 2026), and Foundry.
 
-Foundry is the newest project in Aaron's current portfolio project list.
+Takal is the most recent project in Aaron's current portfolio project list.
 
-If asked about Aaron's most recent, latest, or newest project, the answer is Foundry.
+If asked about Aaron's most recent, latest, or newest project, the answer is Takal (with Peel built right before it in December 2026).
+
+# Takal
+
+Role:
+Full-Stack & Native iOS Developer
+
+Project Type:
+Personal Project
+
+Repository:
+https://github.com/AaronArada11/Takal
+
+Tech Stack:
+- Swift 6
+- SwiftUI
+- SwiftData
+- Swift Charts
+- iOS Share Extension (App Groups)
+- Keychain Services
+- Python
+- FastAPI
+- Pydantic v2
+- PostgreSQL
+- Supabase Auth
+- SQLAlchemy 2.0
+- Alembic
+- Google OR-Tools (CP-SAT)
+- Gemini API
+- Docker
+
+Description:
+Takal ("Know what to eat, how much to eat, and what to buy, every single week.") is a Filipino-first native iOS meal planner, nutrition tracker, smart grocery list, and personal cookbook application. It helps Filipino fitness enthusiasts, students, and budget-conscious households plan weekly meals, hit calorie and protein goals, and shop within a Philippine peso budget.
+
+Features:
+- Progressive 5-step onboarding with deterministic Mifflin-St Jeor BMR/TDEE nutrition engine and backend/iOS parity
+- Filipino-first food and recipe database (42 Philippine ingredients with USDA FoodData Central provenance, Filipino/English aliases, and local household units like tasa, sandok, piraso, kutsara, and kutsarita; 26 backend recipes and 15 offline-ready iOS recipes)
+- Hybrid AI + Google OR-Tools CP-SAT weekly meal planner optimizing calories, protein, PHP budget, variety, ingredient reuse, batch leftovers, and locked meals with deterministic fallback
+- Daily "Today" dashboard separating planned vs. consumed nutrition, one-tap planned meal logging, custom/carinderia logging, and immutable historical nutrition snapshots
+- Smart grocery list with unit normalization, batch-leftover deduplication, pantry deduction, practical purchase rounding, PHP budget tracking, and native iOS ShareLink export
+- Native iOS Share Extension via App Groups for importing recipes from social media (TikTok, YouTube) and web URLs with Schema.org JSON-LD parsing, SSRF protection, prompt-injection-safe LLM fallback, and human-in-the-loop review
+- Step-by-step Cooking Mode with scaled ingredient checklists, built-in countdown timers, screen wake-lock, and post-cook portion logging
+- Offline-first 5-tab iOS navigation (Today, Planner, Log, Grocery, You) with SwiftData persistence, Keychain token storage, idempotent sync queue, and Swift Charts progress tracking
+
+Contributions:
+- Architected and built both the native iOS 18+ SwiftUI app (zero third-party iOS dependencies) and the FastAPI modular monolith backend (30 SQLAlchemy tables + Alembic migrations)
+- Built the deterministic nutrition engine and shared parity fixture suite verified across both Swift and Python
+- Implemented the OR-Tools CP-SAT constraint solver with hybrid LLM ranking and explicit infeasibility diagnostics
+- Engineered the SSRF-hardened, prompt-injection-safe recipe import pipeline and native iOS Share Extension
+- Verified with 38 backend pytest/Hypothesis tests, Ruff lint, and 28 iOS XCTest unit tests
+
+Key Learnings:
+- Native iOS architecture with Swift 6, SwiftUI, SwiftData, and Share Extensions
+- Constraint optimization with Google OR-Tools CP-SAT
+- Separating deterministic domain math from LLM assistance
+- Cross-platform domain parity testing between Python and Swift
+- SSRF defense and prompt-injection isolation for untrusted web/social content
+
+# Peel
+
+Role:
+Native iOS Developer
+
+Project Type:
+Personal Project
+
+Repository:
+https://github.com/AaronArada11/Peel
+
+Tech Stack:
+- Swift 6
+- SwiftUI
+- PhotoKit
+- SwiftData
+- Custom Animatable / Canvas Cylindrical Page-Peel Renderer
+- Metal Shading Language (reference shader)
+- XCTest
+- XCUITest
+
+Description:
+Peel ("Keep what matters.") is a native iPhone photo cleaner designed to feel like flipping through a physical photo album rather than a storage utility. It helps iPhone users declutter camera rolls through a physically inspired page-peeling swipe gesture, multi-step undo, and a safe batch deletion workflow—built with zero third-party dependencies for iOS 17+.
+
+Features:
+- Photo-first review canvas (~85–90% photo prominence) with custom GPU Canvas cylindrical page-peeling animation, touch-dependent pivot, curved paper underside, cast shadow, spring cancel, and reversed-peel Undo
+- Authoritative ReviewSessionEngine with duplicate-commit guard, multi-step LIFO undo, external PhotoKit library deletion reconciliation, and bounded 4-photo prefetch window
+- Safe batch deletion queue with individual restore, restore all, estimated reclaimed storage, and explicit confirmation dialog noting Apple's 30-day Recently Deleted window
+- Home screen with Continue Previous Session, All Photos, Screenshots, Favorites, Browse by Month & Year, and Newest First / Oldest First / Random sorting
+- SwiftData session persistence keyed by stable PHAsset.localIdentifier rather than fragile array indices
+- Dark-first adaptive design system with Light Mode, Dynamic Type, VoiceOver custom actions, Reduce Motion fallback, and Differentiate Without Color badges
+- Privacy-first architecture with no backend, accounts, analytics, or external network calls
+
+Contributions:
+- Designed and built the modular 52-file Swift 6 / SwiftUI application across App, Core, Domain, Data, Features, and Shared layers
+- Implemented the custom cylindrical page-peel geometry, physics, and constant-hierarchy Canvas renderer
+- Built PhotoKit integration (PHAsset, PHCachingImageManager, lazy PHPhotoLibraryChangeObserver) and SwiftData persistence
+- Verified with 25 XCTest unit tests, 1 end-to-end XCUITest, iPhone 17 Simulator verification, and physical iPhone testing
+
+Key Learnings:
+- Swift 6 strict concurrency and @Observable / @MainActor state architecture
+- Custom gesture physics and GPU-accelerated SwiftUI Canvas animation
+- PhotoKit caching, limited library permissions, and external mutation reconciliation
+- Privacy-first, zero-dependency native iOS engineering
+
+# CORSA
+
+Role:
+Full-Stack & Mobile Developer
+
+Project Type:
+Personal Project
+
+Repository:
+https://github.com/AaronArada11/Corsa
+
+Tech Stack:
+- React Native
+- Expo
+- TypeScript
+- SQLite (schema v12)
+- Supabase Auth
+- expo-location & expo-task-manager
+- OSRM & Photon routing
+- Kotlin & Android Room (original Android architecture)
+
+Description:
+CORSA is a cross-platform mobile vehicle ownership application for both cars and motorcycles. It unifies explainable maintenance predictions, fuel efficiency analytics, single-source expense tracking, background GPS trip tracking, receipt and document OCR scanning, ownership forecasts, monthly budgets, and a custom studio vehicle garage with 204 paint-masked vehicle renders.
+
+Features:
+- Mixed car and motorcycle garage supporting 204 exact-model and brand-default studio vehicle posters (100 cars + 104 motorcycles) with lossless semantic paint masks, 30 automotive paint swatches, and custom HSV color wheel
+- Explainable maintenance calculator combining mileage and calendar intervals (Overdue, DueNow, DueSoon, Scheduled, NeedsBaseline) anchored to real service history
+- Full-tank anchor fuel efficiency analytics with PARTIAL and GAP segment handling and 6-month interactive spending charts
+- Single-source unified spending ledger (fuel, maintenance, and manual expenses) with receipt/document OCR auto-fill
+- Screen-independent background/locked-screen GPS trip tracking with incremental SQLite point persistence, Pause/Resume segmented distance calculation, interrupted-trip recovery, and Transparent Sticker / Summary Card route exports
+- 30/90/365-day ownership cost forecasts, monthly category budgets, plain-JSON local backup/restore with embedded attachments, and optional Supabase email-code accounts with user profiles
+
+Contributions:
+- Transitioned CORSA from its initial Android Kotlin/XML/Room baseline into a cross-platform React Native + Expo TypeScript app with 12 versioned SQLite schema migrations
+- Built pure domain calculators for maintenance, fuel efficiency, spending aggregation, forecasts, and trip distance/duration
+- Engineered the background GPS tracking engine, semantic paint-mask compositing pipeline across 204 vehicles, and local backup/transfer system
+- Verified with ESLint, TypeScript typecheck, 126 automated unit & in-memory SQLite tests, and iPhone 17 Simulator checks
+
+Key Learnings:
+- Offline-first mobile data modeling and incremental SQLite schema migrations
+- Background location tracking and crash-safe state recovery
+- Image compositing and semantic mask pipelines in mobile UI
+- Pure-function domain separation for deterministic testing
+
+# Are You Cooked
+
+Role:
+Full-Stack & AI Systems Developer
+
+Project Type:
+Personal Project / Prototype
+
+Tech Stack:
+- Python
+- FastAPI
+- Pydantic
+- Uvicorn
+- SQLAlchemy 2
+- PostgreSQL 17
+- Alembic
+- Docker
+- Next.js App Router
+- React
+- TypeScript
+- Tailwind CSS v4
+- shadcn/ui
+- CodeMirror
+
+Description:
+Are You Cooked is an AI technical interviewer prototype for programming practice where candidates solve a coding exercise, explain their approach, answer focused follow-ups, and receive six-dimension rubric feedback tied strictly to observable session evidence.
+
+Features:
+- Enforced interview session lifecycle (introduction → solving → submitted → feedback → ended) with server-generated UUIDs, UTC timestamps, code snapshots, hints, and test attempts
+- Sandboxed Docker sibling-container code executor with no network, no host mounts, read-only filesystem, dropped capabilities, unprivileged user, and CPU/memory/process/5-second wall-time/output limits
+- Separation of public test cases during solving from hidden test cases and reference solutions evaluated only after submission
+- Focused deterministic interviewer providing one follow-up at a time plus graduated hints using only public exercise data
+- Six-dimension Pydantic rubric feedback validating that every cited event ID belongs to the session, with honest insufficient-evidence handling
+- Responsive Next.js + CodeMirror Python workspace with offline exploration mode and session JSON/code export
+
+Contributions:
+- Designed and implemented the FastAPI session engine, Docker sandbox execution pipeline, deterministic interviewer, and evidence-validated feedback module
+- Built the Next.js App Router + CodeMirror frontend workspace and session-only proxy layer
+- Verified with 9 backend tests, 5 frontend tests, live sandbox timeout/hidden-test checks, TypeScript, ESLint, and Next.js production build
+
+Key Learnings:
+- Untrusted code execution sandboxing with hardened Docker containers
+- Evidence-grounded rubric evaluation and strict hidden-test isolation
+- Stateful multi-phase interview session modeling
 
 # Foundry
 

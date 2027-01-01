@@ -11,6 +11,41 @@ import { projects } from "../projectsData";
 const PROJECT_IMAGE_SIZES = "(max-width: 960px) calc(100vw - 3rem), 45vw";
 
 function ProjectPreview({ project, priority }) {
+  if (!project.image) {
+    const meta = project.previewMeta;
+
+    return (
+      <div className="project-preview">
+        <div className="project-preview__window project-preview__window--spec">
+          <div className="project-preview__spec">
+            <div className="project-preview__spec-bar">
+              <span>{meta?.platform ?? project.category}</span>
+              <span>{project.year}</span>
+            </div>
+
+            <div className="project-preview__spec-body">
+              <p className="project-preview__spec-title">{project.name}</p>
+              <p className="project-preview__spec-tagline">
+                {meta?.tagline ?? project.shortDescription}
+              </p>
+
+              {meta?.metrics?.length ? (
+                <dl className="project-preview__spec-metrics">
+                  {meta.metrics.map((item) => (
+                    <div key={item.label}>
+                      <dt>{item.label}</dt>
+                      <dd>{item.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : null}
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="project-preview">
       <div className="project-preview__window">
@@ -39,6 +74,7 @@ function ProjectPreview({ project, priority }) {
 function ProjectActions({ project, onOpenChat }) {
   const opensChat = project.demoAction === "chat";
   const isExternalDemo = project.liveDemo?.startsWith("http");
+  const hasAnyAction = opensChat || Boolean(project.liveDemo) || Boolean(project.github);
 
   return (
     <div className="project-actions">
@@ -63,15 +99,21 @@ function ProjectActions({ project, onOpenChat }) {
           <ExternalLink size={15} aria-hidden="true" />
         </a>
       ) : null}
-      <a
-        href={project.github}
-        aria-label={`View ${project.name} source code`}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Source code
-        <FolderGit2 size={15} aria-hidden="true" />
-      </a>
+      {project.github ? (
+        <a
+          href={project.github}
+          aria-label={`View ${project.name} source code`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Source code
+          <FolderGit2 size={15} aria-hidden="true" />
+        </a>
+      ) : !hasAnyAction ? (
+        <span className="project-actions__status">
+          Local prototype · Source private
+        </span>
+      ) : null}
     </div>
   );
 }
@@ -185,7 +227,7 @@ export function ProjectsPage({ onOpenChat }) {
         <header className="projects-hero">
           <h1>Projects</h1>
           <p className="projects-hero__output">
-            {projects.length} selected AI, ML, and full-stack engineering projects
+            {projects.length} selected AI, ML, mobile, and full-stack engineering projects
           </p>
           <div className="projects-hero__rule">
             <span>

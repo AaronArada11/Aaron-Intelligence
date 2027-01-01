@@ -1,3 +1,195 @@
+# Takal
+
+Problem:
+
+Filipino fitness enthusiasts, students, and budget-conscious households struggle to connect daily eating, macro goals, and weekly grocery shopping because most nutrition and meal-planning apps center on Western ingredients, lack Philippine peso budgeting, and rely on ungrounded LLM calorie estimates. Takal was built as a Filipino-first native iOS meal planner, nutrition tracker, smart grocery list, and personal cookbook where deterministic nutrition math and constraint optimization work together.
+
+Repository:
+
+https://github.com/AaronArada11/Takal
+
+Role:
+
+Personal Project / Full-Stack & Native iOS Developer
+
+Architecture:
+
+* Native iOS App (`ios/`): Swift 6, SwiftUI (`@Observable`, `@MainActor`, `TabView`, `NavigationStack`, Swift Charts), SwiftData offline-first store (10 `@Model` entities) with idempotent sync queue, Keychain token storage, iOS 18.0+, zero third-party iOS dependencies
+* Share Extension (`ios/TakalShareExtension/`): Native iOS Share Extension communicating via App Groups (`group.com.takal.shared`) and deep links (`takal://import`)
+* Backend (`backend/`): Python 3.12+ (`uv`), FastAPI modular monolith, Pydantic v2, SQLAlchemy 2.0 (30 tables), Alembic migrations, PostgreSQL (Supabase-hosted in production)
+* Optimization & AI: Google OR-Tools CP-SAT constraint solver + deterministic nutrition engine + provider-independent LLM client (verified with Gemini) with structured JSON outputs and deterministic fallback
+* Quality & Ops: Pytest + Hypothesis property-based testing (38 passing tests), Ruff, XCTest (28 passing iOS unit tests), Docker Compose, GitHub Actions CI
+
+Technical Decisions:
+
+Why separate deterministic nutrition math from the LLM?
+
+* LLMs should never be the authoritative source of calories, macros, or metabolic calculations.
+* A deterministic Mifflin-St Jeor BMR/TDEE engine and USDA FoodData Central (`USDA_FDC`) provenance model ensure accurate, reproducible nutrition numbers with shared backend/iOS parity fixtures.
+
+Why Google OR-Tools CP-SAT for weekly meal planning?
+
+* Weekly meal planning is a multi-constraint optimization problem across calories, protein, PHP budget, allergies/exclusions, variety, ingredient reuse, batch leftovers, and locked meals.
+* CP-SAT strictly enforces hard constraints (never silently violating allergies or locked meals) and returns explicit infeasibility diagnostics when goals conflict.
+
+Why a native iOS Share Extension + SSRF-hardened recipe import?
+
+* Users discover recipes on TikTok, YouTube, and food blogs; a native Share Extension makes saving them one tap away.
+* Parsing Schema.org JSON-LD first, enforcing SSRF protection, isolating untrusted captions against prompt injection, and requiring human-in-the-loop review keeps imported recipes safe and accurate.
+
+Key Learnings:
+
+* Designing cross-platform domain parity between Swift 6 and Python
+* Constraint programming with Google OR-Tools CP-SAT
+* Offline-first SwiftData persistence with idempotent sync queues
+* Hardening web/social ingestion pipelines against SSRF and prompt injection
+* Building adaptive WCAG-verified design systems (Malunggay, Pandan, Rice, Turmeric, Charcoal)
+
+Impact:
+
+Takal demonstrates end-to-end product engineering across native iOS (Swift 6/SwiftUI/SwiftData) and a modular Python/FastAPI backend with operations research (OR-Tools) and grounded AI workflows tailored specifically to Philippine cuisine and budgets.
+
+
+# Peel
+
+Problem:
+
+Most iPhone photo cleaners feel like cold storage utilities—clinical grids and instant-delete buttons that make users anxious about accidentally losing meaningful memories. Peel ("Keep what matters.") was built to make decluttering a camera roll feel like flipping through a physical photo album using a tactile page-peeling gesture, multi-step undo, and a safe batch deletion queue.
+
+Repository:
+
+https://github.com/AaronArada11/Peel
+
+Role:
+
+Personal Project / Native iOS Developer
+
+Architecture:
+
+* Language & UI: Swift 6 (strict concurrency), SwiftUI (`@Observable`, `@MainActor`, `NavigationStack`, `sensoryFeedback`), iOS 17.0+, zero third-party dependencies
+* Photo Library: PhotoKit (`PHAsset`, `PHCachingImageManager`, lazy `PHPhotoLibraryChangeObserver`)
+* Persistence: SwiftData (`PersistedSessionRecord`, `SwiftDataSessionRepository`) keyed by stable `PHAsset.localIdentifier`
+* Animation: Custom cylindrical page-peel geometry (`PagePeelGeometry`, `PeelPhysics`, `PeelGestureState`) and constant-hierarchy GPU `Canvas` renderer (`PagePeelModifier`), with `PagePeel.metal` preserved as a shader reference
+* Testing: 25 XCTest unit tests + 1 end-to-end XCUITest passing on iPhone 17 Simulator, plus physical iPhone testing
+
+Technical Decisions:
+
+Why separate transient gesture state from committed review state?
+
+* Keeping `PeelGestureState` isolated from the authoritative `ReviewSessionEngine` prevents animation frames from mutating domain state, guards against duplicate commits, and makes multi-step LIFO undo deterministic.
+
+Why key persisted sessions by `PHAsset.localIdentifier` instead of array indices?
+
+* Camera rolls change externally when photos are added or deleted in Apple Photos; stable identifiers allow `ReviewSessionEngine` to reconcile external deletions safely.
+
+Why a batch deletion queue instead of immediate delete on swipe?
+
+* Swiping left should feel fast and low-anxiety; staging deletions in `DeletionQueueView` with individual restore, estimated size, and an explicit confirmation dialog (noting Apple's 30-day Recently Deleted window) prevents accidental loss.
+
+Key Learnings:
+
+* Swift 6 strict concurrency and clean protocol-based dependency injection (`AppContainer`)
+* Custom cylindrical page-peel geometry and gesture physics in SwiftUI Canvas
+* PhotoKit caching, bounded prefetch windows, and Limited Library permissions
+* Privacy-first native iOS development with zero external dependencies or network calls
+
+Impact:
+
+Peel showcases native iOS craft—combining custom gesture animation, PhotoKit/SwiftData engineering, accessibility (VoiceOver custom actions, Dynamic Type, Reduce Motion), and thorough XCTest/XCUITest coverage in a zero-dependency Swift 6 app.
+
+
+# CORSA
+
+Problem:
+
+Car and motorcycle owners often track oil changes, fuel fill-ups, receipts, documents, and trips across scattered notes or spreadsheets, making it hard to know what maintenance is actually due or what a vehicle truly costs to run. CORSA was built as an offline-first mobile garage that turns mileage, service history, fuel logs, and GPS trips into explainable maintenance deadlines and ownership analytics.
+
+Repository:
+
+https://github.com/AaronArada11/Corsa
+
+Role:
+
+Personal Project / Full-Stack & Mobile Developer
+
+Architecture:
+
+* Mobile App (`mobile/`): React Native, Expo, TypeScript, Expo Router, SQLite (12 versioned schema migrations), `expo-location` & `expo-task-manager` background GPS engine
+* Original Architecture Baseline: Kotlin, Android XML/Material, Room over SQLite, MVVM (transitioned to React Native + Expo for cross-platform iOS and Android support)
+* Pure Domain Layer: Deterministic `MaintenanceCalculator`, `FuelCalculator`, `analyticsChart` (pure-TypeScript 24-bit RGB PNG spline renderer), `receiptScan`, `backup`, and `tripTrackingEngine`
+* Routing & Auth: OSRM + Photon Philippines routing (with clean offline fallback) and optional Supabase email-code accounts & user profiles
+* Visual Asset Pipeline: 204 exact-model and brand-default studio vehicle posters (100 cars + 104 motorcycles) with lossless pure-white RGB semantic paint masks composited via luminance-adaptive `overlay` + `screen` + `multiply` blending
+* Verification: ESLint, `tsc --noEmit`, and 126 automated unit & in-memory SQLite tests, plus iPhone 17 Simulator verification
+
+Technical Decisions:
+
+Why one source of truth per financial transaction?
+
+* Fuel lives only in `fuel_log`, services only in `maintenance_log`, and other costs in `expense`. A unified projection sums each stored row once and links directly to its source editor, eliminating double-counting and synchronization bugs.
+
+Why consecutive full-tank anchors for fuel efficiency?
+
+* Partial fills cannot determine exact consumption alone; CORSA anchors consecutive `FULL` fills (summing intervening `PARTIAL` liters) and uses explicit `GAP` markers to break incomplete segments honestly rather than fabricating averages.
+
+Why incremental SQLite GPS point persistence for Trip Tracking?
+
+* Storing GPS points incrementally in `active_trip_point` with Pause/Resume segment splitting prevents cross-pause straight-line distance inflation and allows explicit recovery if the app is interrupted.
+
+Key Learnings:
+
+* Offline-first mobile architecture and backward-compatible SQLite migrations (v1 through v12)
+* Background GPS tracking, segmented route math, and crash-safe trip recovery
+* Semantic image masking and automotive paint-blend compositing at scale (204 vehicles)
+* Designing pure-function domain calculators decoupled from UI and storage
+
+Impact:
+
+CORSA is Aaron's deepest mobile systems project—spanning domain modeling, 12 database migrations, background location tracking, OCR receipt/document flows, local backup/transfer, and a 204-vehicle custom visual pipeline verified by 126 automated tests.
+
+
+# Are You Cooked
+
+Problem:
+
+Standard coding practice platforms only grade final submitted code against test cases, ignoring how a candidate reasons, communicates trade-offs, and responds to follow-up questions during a real technical interview. Are You Cooked was built as an evidence-based AI technical interviewer prototype that records the entire problem-solving session and grounds rubric feedback strictly in observable events.
+
+Role:
+
+Personal Project / Full-Stack & AI Systems Developer
+
+Architecture:
+
+* Backend: Python, FastAPI, Pydantic, Uvicorn, SQLAlchemy 2, psycopg 3, Alembic, PostgreSQL 17, Docker Compose
+* Isolated Execution (`backend/app/execution.py`): Disposable read-only Docker sibling container with no network, no host mounts, dropped Linux capabilities, unprivileged user, and CPU, memory, process, 5-second wall-time, and output limits
+* Interview & Feedback Engine: Enforced session state machine (`introduction → solving → submitted → feedback → ended`), deterministic focused interviewer (`interviewer.py`) with graduated hints, and six-dimension Pydantic feedback validator (`feedback.py`) verifying every cited event ID belongs to the session
+* Frontend: Next.js App Router, React, TypeScript, Tailwind CSS v4, shadcn/ui (Radix), CodeMirror Python editor, session-only Next.js API proxy
+
+Technical Decisions:
+
+Why run candidate code in hardened sibling Docker containers?
+
+* Candidate submissions are untrusted code and must never execute inside the FastAPI backend process or an unrestricted host shell.
+* Disposable read-only containers with dropped capabilities, no network, and strict resource/time caps contain infinite loops and malicious payloads.
+
+Why isolate hidden tests and reference solutions from the interviewer?
+
+* Keeping hidden cases and reference code strictly outside interviewer inputs ensures hints and follow-ups cannot accidentally leak answers, and hidden cases only run after submission.
+
+Why validate every cited event ID in rubric feedback?
+
+* Requiring evidence links to real session UUIDs (messages, code snapshots, test runs, hints) prevents unsupported claims and enforces honest insufficient-evidence reporting.
+
+Key Learnings:
+
+* Sandboxing untrusted code execution with Docker security constraints
+* Designing auditable, evidence-linked evaluation rubrics
+* Building stateful session lifecycles with clean frontend/backend proxy boundaries
+
+Impact:
+
+Are You Cooked demonstrates security-conscious systems engineering and thoughtful AI evaluation design—prioritizing isolated execution, hidden-test integrity, and evidence-grounded feedback over unverified scores.
+
+
 # Foundry
 
 Problem:

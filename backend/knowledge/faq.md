@@ -8,29 +8,31 @@ Aaron is pursuing a Bachelor of Science in Computer Science with specialization 
 
 ## What programming languages does Aaron know?
 
-Aaron works primarily with Python and JavaScript/TypeScript but also has experience with Java, SQL, and C++.
+Aaron works primarily with Python, TypeScript/JavaScript, and Swift, and also has experience with Kotlin, Java, SQL, and C++.
 
 ---
 
 ## What AI projects has Aaron worked on?
 
 Aaron has worked on:
+- Takal (Filipino-first native iOS meal planner & nutrition tracker combining a deterministic nutrition engine, Google OR-Tools CP-SAT solver, and Gemini-assisted recipe import/ranking)
 - Aaron Intelligence (Gemini + Supabase pgvector RAG portfolio chatbot with Langfuse observability)
+- Are You Cooked (evidence-based technical interviewer prototype with sandboxed Docker execution and rubric-validated feedback)
 - KUMPAS (real-time Filipino Sign Language recognition using MediaPipe + LSTM deep learning)
-- Mirror Mentor (AI-powered journaling and self-reflection app using Gemini API)
+- Mirror Mentor (4th-place hackathon Socratic AI coding mentor using Gemini API)
 - Scriptorium (AI-assisted reading and study platform)
 
-He has also built full-stack software engineering projects including Foundry (extensible 6-tool developer utility web app) and AlgoVisualizer.
+He has also built native mobile and full-stack software engineering projects including Peel (native SwiftUI photo cleaner with custom page-peeling gestures), CORSA (cross-platform car & motorcycle ownership app with maintenance predictions, GPS trip tracking, and 204 paint-masked vehicle renders), Foundry (extensible 6-tool developer utility web app), and AlgoVisualizer.
 
 ---
 
 ## What is Aaron's newest project?
 
-Aaron's newest listed project is Foundry, an extensible public web application for practical utilities.
+Aaron's newest listed project is Takal, a Filipino-first native iOS meal planner, nutrition tracker, smart grocery list, and personal cookbook built with Swift 6, SwiftUI, SwiftData, FastAPI, PostgreSQL, Google OR-Tools CP-SAT, and Gemini.
 
-It uses a registry-driven catalog so adding a tool manifest and feature module automatically adds the tool to search, navigation, and routing. Its six current tools are Link QR Generator, permitted YouTube and TikTok downloaders, Image Format Converter, PDF to Word, and Schedule Comparator.
+Right before Takal in December 2026, he also built Peel (a native SwiftUI iPhone photo cleaner with physically inspired page-peeling gestures) and CORSA (a cross-platform vehicle ownership app for cars and motorcycles).
 
-The source code is available at https://github.com/AaronArada11/The-Foundry.
+The Takal source code is available at https://github.com/AaronArada11/Takal.
 
 ---
 
