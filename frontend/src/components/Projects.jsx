@@ -1,26 +1,20 @@
 import { ExternalLink, FolderGit2, MessageCircle } from "lucide-react";
 import { projects } from "../projectsData";
 
-const FEATURED_PROJECTS = projects.slice(0, 3);
+const RECENT_PROJECTS = projects.slice(0, 4);
 const PROJECT_IMAGE_SIZES =
   "(max-width: 699px) calc(100vw - 3rem), (max-width: 1024px) calc(50vw - 3.5rem), 28rem";
 
-function FeaturedProjectCard({ project, index, onOpenChat }) {
+function RecentProjectCard({ project, index, onOpenChat }) {
   const opensChat = project.demoAction === "chat";
   const hasDemo = opensChat || project.liveDemo;
+  const meta = project.previewMeta;
 
   return (
-    <div
-      className="homepage-project-card__parallax scroll-parallax scroll-parallax-card"
-      style={{
-        "--parallax-distance": index === 0 ? "40px" : "56px",
-        "--parallax-end": index === 0 ? "-8px" : "-14px",
-      }}
+    <article
+      className="homepage-project-card"
+      style={{ "--project-accent": project.previewColor }}
     >
-      <article
-        className="homepage-project-card"
-        style={{ "--project-accent": project.previewColor }}
-      >
         <div className="homepage-project-card__windowbar">
           <span className="homepage-project-card__window-path">
             {project.category}
@@ -28,24 +22,50 @@ function FeaturedProjectCard({ project, index, onOpenChat }) {
           <span className="homepage-project-card__year">{project.year}</span>
         </div>
 
-        <div className="homepage-project-card__preview">
-          <picture>
-            <source
-              type="image/avif"
-              srcSet={project.imageAvifSrcSet}
-              sizes={PROJECT_IMAGE_SIZES}
-            />
-            <img
-              src={project.image}
-              alt={project.imageAlt}
-              width={project.imageWidth}
-              height={project.imageHeight}
-              className={`homepage-project-card__image homepage-project-card__image--${project.imageFit ?? "cover"}`}
-              loading={index === 0 ? "eager" : "lazy"}
-              fetchPriority={index === 0 ? "high" : "auto"}
-              decoding="async"
-            />
-          </picture>
+        <div
+          className={`homepage-project-card__preview${
+            project.image ? "" : " homepage-project-card__preview--spec"
+          }`}
+        >
+          {project.image ? (
+            <picture>
+              <source
+                type="image/avif"
+                srcSet={project.imageAvifSrcSet}
+                sizes={PROJECT_IMAGE_SIZES}
+              />
+              <img
+                src={project.image}
+                alt={project.imageAlt}
+                width={project.imageWidth}
+                height={project.imageHeight}
+                className={`homepage-project-card__image homepage-project-card__image--${project.imageFit ?? "cover"}`}
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchPriority={index === 0 ? "high" : "auto"}
+                decoding="async"
+              />
+            </picture>
+          ) : (
+            <div className="project-preview__spec project-preview__spec--compact">
+              <div className="project-preview__spec-bar">
+                <span>{meta?.platform ?? project.category}</span>
+              </div>
+
+              <div className="project-preview__spec-body">
+                <p className="project-preview__spec-title">{project.name}</p>
+                {meta?.metrics?.length ? (
+                  <dl className="project-preview__spec-metrics">
+                    {meta.metrics.map((item) => (
+                      <div key={item.label}>
+                        <dt>{item.label}</dt>
+                        <dd>{item.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                ) : null}
+              </div>
+            </div>
+          )}
         </div>
 
         <div className="homepage-project-card__body">
@@ -84,22 +104,27 @@ function FeaturedProjectCard({ project, index, onOpenChat }) {
                 <ExternalLink size={14} aria-hidden="true" />
               </a>
             ) : null}
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`View ${project.name} source code on GitHub`}
-              className={`homepage-project-card__link${
-                hasDemo ? "" : " homepage-project-card__link--source"
-              }`}
-            >
-              Source
-              <FolderGit2 size={14} aria-hidden="true" />
-            </a>
+            {project.github ? (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View ${project.name} source code on GitHub`}
+                className={`homepage-project-card__link${
+                  hasDemo ? "" : " homepage-project-card__link--source"
+                }`}
+              >
+                Source
+                <FolderGit2 size={14} aria-hidden="true" />
+              </a>
+            ) : !hasDemo ? (
+              <span className="project-actions__status">
+                Local prototype · Source private
+              </span>
+            ) : null}
           </div>
         </div>
       </article>
-    </div>
   );
 }
 
@@ -118,12 +143,12 @@ export function Projects({ onOpenChat, onNavigate }) {
       style={{ background: "var(--ctp-base)" }}
     >
       <div className="homepage-projects__inner mx-auto max-w-6xl">
-        <div className="scroll-parallax scroll-parallax-soft mb-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mb-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <h2
             className="font-sans text-2xl font-semibold tracking-tight sm:text-3xl"
             style={{ color: "var(--ctp-text)" }}
           >
-            Featured Projects
+            Recent Projects
           </h2>
           <a
             href="/projects"
@@ -136,8 +161,8 @@ export function Projects({ onOpenChat, onNavigate }) {
         </div>
 
         <div className="homepage-projects__grid">
-          {FEATURED_PROJECTS.map((project, index) => (
-            <FeaturedProjectCard
+          {RECENT_PROJECTS.map((project, index) => (
+            <RecentProjectCard
               key={project.name}
               project={project}
               index={index}

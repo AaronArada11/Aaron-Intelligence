@@ -152,7 +152,7 @@ export function MapCard() {
   }, []);
 
   return (
-    <article className="homepage-map scroll-parallax scroll-parallax-deep w-full rounded-xl p-5">
+    <article className="homepage-map w-full rounded-xl p-5">
       <div className="homepage-map__header">
         <div className="homepage-map__title">
           <MapPin

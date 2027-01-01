@@ -7,11 +7,23 @@
 - Python
 - JavaScript
 - TypeScript
+- Swift
+- Kotlin
 - Java
 - SQL
 - C++
 - C#
-- Swift
+
+# Mobile Development
+
+- SwiftUI
+- SwiftData
+- PhotoKit
+- iOS Share Extensions (App Groups & Keychain)
+- React Native
+- Expo
+- Android XML / Room / MVVM
+- SQLite
 
 # Frontend
 
@@ -20,16 +32,21 @@
 - TailwindCSS
 - HTML
 - shadcn/ui
+- CodeMirror
 
 # Backend
 
 - FastAPI
+- Pydantic
+- SQLAlchemy & Alembic
 - Node.js
 - REST APIs
 - Python HTTP Servers
 
-# AI / Machine Learning
+# AI / Machine Learning & Optimization
 
+- Google OR-Tools (CP-SAT)
+- Gemini API & RAG
 - TensorFlow
 - Keras
 - MediaPipe

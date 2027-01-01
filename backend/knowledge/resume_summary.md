@@ -28,6 +28,14 @@ Aaron's strongest project areas include:
 
 # Resume Project Highlights
 
+Takal is a Filipino-first native iOS meal planner, nutrition tracker, smart grocery list, and personal cookbook built with Swift 6, SwiftUI, SwiftData, FastAPI, PostgreSQL, Google OR-Tools CP-SAT, and Gemini API. It pairs a deterministic Mifflin-St Jeor nutrition engine and 42-ingredient Philippine food database with a CP-SAT weekly meal optimizer, smart grocery aggregation, Cooking Mode, and a native iOS Share Extension for SSRF-hardened recipe importing.
+
+Peel is a zero-dependency native iOS photo cleaner built with Swift 6, SwiftUI, PhotoKit, and SwiftData. It features a custom GPU Canvas cylindrical page-peeling gesture renderer, multi-step LIFO undo, stable PHAsset-keyed session persistence, and a safe batch deletion queue verified by 25 XCTest unit tests and an end-to-end XCUITest.
+
+CORSA is a cross-platform mobile vehicle ownership application for cars and motorcycles built with React Native, Expo, TypeScript, SQLite (schema v12), and Supabase Auth. It provides explainable mileage/calendar maintenance predictions, full-tank fuel efficiency analytics, unified expense tracking, background GPS trip tracking, receipt/document OCR, ownership cost forecasts, and 204 paint-masked studio vehicle renders verified by 126 automated tests.
+
+Are You Cooked is an evidence-based technical interviewer prototype built with FastAPI, PostgreSQL, Docker, Next.js App Router, TypeScript, and CodeMirror. It executes untrusted candidate Python code inside hardened, networkless read-only Docker sibling containers and validates six-dimension rubric feedback against observable session event IDs.
+
 Foundry is an extensible public utility application built with React, TypeScript, Vite, FastAPI, Python, FFmpeg, Redis, S3-compatible object storage, and Docker.
 
 Foundry uses a registry-driven catalog where adding a tool manifest and feature module automatically updates search, navigation, and routing. Its six registered tools include a link QR generator, permitted YouTube and TikTok downloaders, image format conversion, PDF-to-Word conversion. The production architecture separates web and worker processes and uses Redis-backed queues with S3-compatible artifact storage.

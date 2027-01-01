@@ -33,7 +33,7 @@ export function Contact() {
   return (
     <div className="homepage-contact md:col-span-2">
       <div
-        className="scroll-parallax scroll-parallax-deep grid gap-4 rounded-lg p-5 md:grid-cols-[minmax(0,1fr)_minmax(280px,0.85fr)] md:p-6"
+        className="grid w-full gap-4 rounded-lg p-5 md:grid-cols-[minmax(0,1fr)_minmax(280px,0.85fr)] md:p-6"
         style={{
           background: "var(--ctp-mantle)",
           border: "1px solid var(--ctp-surface0)",
