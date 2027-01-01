@@ -131,7 +131,7 @@ export function Projects({ onOpenChat, onNavigate }) {
             className="inline-flex min-h-9 items-center transition-opacity hover:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
             style={{ color: "var(--ctp-subtext1)", outlineColor: "var(--ctp-accent)" }}
           >
-            View all {projects.length} projects &amp; case studies →
+            View all {projects.length} projects →
           </a>
         </div>
 

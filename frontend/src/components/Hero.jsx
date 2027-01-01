@@ -82,20 +82,6 @@ export function Hero({ onNavigate }) {
               className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs font-medium"
               style={{ color: "var(--ctp-subtext1)" }}
             >
-              <span
-                className="inline-flex items-center gap-1.5"
-                style={{ color: "var(--ctp-accent)" }}
-              >
-                <span
-                  className="h-2 w-2 rounded-full"
-                  style={{ background: "var(--ctp-accent)" }}
-                  aria-hidden="true"
-                />
-                Seeking AI Engineering &amp; SWE Internships
-              </span>
-              <span aria-hidden="true" style={{ color: "var(--ctp-surface2)" }}>·</span>
-              <span>BS CS &apos;27</span>
-              <span aria-hidden="true" style={{ color: "var(--ctp-surface2)" }}>·</span>
               <span className="inline-flex items-center gap-1">
                 <MapPin size={12} aria-hidden="true" />
                 Manila, PH (Remote / Hybrid)
@@ -115,12 +101,7 @@ export function Hero({ onNavigate }) {
               style={{ fontSize: "1rem", color: "var(--ctp-subtext1)", lineHeight: "1.75" }}
             >
               3rd-year Computer Science student at{" "}
-              <GoldLink href="https://www.feutech.edu.ph/">FEUTECH</GoldLink>{" "}
-              and founder of{" "}
-              <span style={{ color: "var(--ctp-text)", fontWeight: 500 }}>
-                AWS Learning Club – FEUTECH
-              </span>
-              . I build production RAG systems, ML pipelines, and full-stack developer tools with Python, FastAPI, Gemini, and React.
+              <GoldLink href="https://www.feutech.edu.ph/">FEUTECH</GoldLink>. I build production RAG systems, ML pipelines, and full-stack developer tools with Python, FastAPI, Gemini, and React.
             </p>
           </div>
 

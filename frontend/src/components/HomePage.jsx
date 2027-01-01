@@ -4,7 +4,6 @@ import { Dashboard } from "./Dashboard";
 import { ErrorBoundary } from "./ErrorBoundary";
 import { Hero } from "./Hero";
 import { Projects } from "./Projects";
-import { Skills } from "./Skills";
 
 const LazyMapCard = lazy(() =>
   import("./MapCard").then((mod) => ({ default: mod.MapCard })),
@@ -13,7 +12,7 @@ const LazyMapCard = lazy(() =>
 function MapCardPlaceholder() {
   return (
     <article
-      className="homepage-map rounded-xl p-5 md:col-span-2 lg:col-span-1"
+      className="homepage-map w-full rounded-xl p-5"
       aria-label="Manila location map"
     >
       <div className="homepage-map__canvas flex items-center justify-center">
@@ -52,7 +51,7 @@ function DeferredMapCard() {
   }, [shouldLoad]);
 
   return (
-    <div ref={sentinelRef} className="contents">
+    <div ref={sentinelRef} className="flex min-w-0 md:col-span-2 lg:col-span-1">
       <ErrorBoundary fallback={<MapCardPlaceholder />}>
         {shouldLoad ? (
           <Suspense fallback={<MapCardPlaceholder />}>
@@ -75,7 +74,6 @@ export default function HomePage({ onOpenChat, onNavigate }) {
     <main id="main-content">
       <Hero onNavigate={onNavigate} />
       <Projects onOpenChat={onOpenChat} onNavigate={onNavigate} />
-      <Skills />
       <section
         id="contact"
         className="homepage-dashboard-contact bg-[var(--ctp-base)] px-6 py-14"

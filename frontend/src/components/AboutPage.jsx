@@ -13,20 +13,20 @@ import Stack from "./Stack";
 
 const leadershipRoles = [
   {
-    role: "Founder & Lead",
-    organization: "AWS Learning Club – FEUTECH",
-    period: "2025 – Present",
-    summary:
-      "Founded the campus AWS Learning Club at FEU Institute of Technology to foster cloud architecture literacy, hands-on AWS labs, and student technical workshops.",
-    tags: ["AWS", "Cloud Computing", "Community Leadership"],
-  },
-  {
-    role: "Active Member & Hackathon Team Lead",
+    role: "Active Member & Hackathon Project Lead",
     organization: "FEU Tech ACM Student Chapter",
     period: "2024 – Present",
     summary:
       "Led and contributed to competitive AI/ML hackathon builds including Mirror Mentor (4th place, ACM Developers Week) and KUMPAS (ACM TechSprint: Asteria 2026).",
     tags: ["Hackathons", "AI/ML", "Team Engineering"],
+  },
+  {
+    role: "Member",
+    organization: "Junior Philippine Computer Society – FEU Tech",
+    period: "2024 – 2025",
+    summary:
+      "Participated in campus computer science community activities, technical sessions, and peer software engineering initiatives.",
+    tags: ["Computer Science", "Community", "Software Engineering"],
   },
 ];
 
@@ -476,7 +476,7 @@ export function AboutPage({ onOpenChat, onNavigate }) {
                 I&apos;m Aaron Arada, a 3rd-year BS Computer Science student at FEU Institute of Technology pursuing AI engineering and software engineering internships (Remote / Hybrid). My work focuses on production RAG pipelines, applied machine learning, and reliable backend APIs.
                 <br />
                 <br />
-                Outside coursework, I founded AWS Learning Club – FEUTECH and actively build with the FEU Tech ACM Student Chapter. Away from my desk, I enjoy billiards, photography, and competitive gaming.
+                Outside coursework, I actively build hackathon and community projects with the FEU Tech ACM Student Chapter. Away from my desk, I enjoy billiards, photography, and competitive gaming.
               </p>
             </div>
 

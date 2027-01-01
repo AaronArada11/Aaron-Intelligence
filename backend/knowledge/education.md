@@ -18,14 +18,13 @@ Areas of Focus:
 - Database Systems
 
 Organizations:
-Currently in the process of founding a school oragnization called AWS Learning Club - FEUTECH
-Acitve member in FEU Tech ACM Student Chapter
+Active member in FEU Tech ACM Student Chapter
 
 ## La Salle College Antipolo
 
 If asked "What school did Aaron graduate/attend from before college?" answer "He attended Senior Highschool at La Salle College Antipolo"
 
-Senior High Scool Track/Strand:
+Senior High School Track/Strand:
 Science, Technology, Engineering, and Mathematics (STEM)
 
 Start Date:

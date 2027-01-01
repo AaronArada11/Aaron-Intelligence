@@ -45,9 +45,9 @@ class MarkdownChunkingTests(TestCase):
     def test_leadership_and_organizations_preserve_body_with_headings(self):
         sample = """# Leadership Experience
 
-## AWS Learning Club - FEUTECH
+## ACM Developers Week
 
-Founded and led the AWS Learning Club at FEU Institute of Technology, organizing cloud workshops and study groups.
+Served as Hackathon Project Lead, coordinating team development, backend architecture, and technical decisions.
 
 # School Organizations
 
@@ -57,8 +57,8 @@ Active member collaborating on software engineering and competitive programming 
 """
         chunks = chunk_markdown(sample, "leadership.md")
         self.assertEqual(len(chunks), 2)
-        self.assertIn("Leadership Experience > AWS Learning Club - FEUTECH", chunks[0])
-        self.assertIn("Founded and led the AWS Learning Club", chunks[0])
+        self.assertIn("Leadership Experience > ACM Developers Week", chunks[0])
+        self.assertIn("Hackathon Project Lead", chunks[0])
         self.assertIn("School Organizations > FEU Tech ACM Student Chapter", chunks[1])
         self.assertIn("competitive programming", chunks[1])
 
