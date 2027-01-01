@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import {
+  ChevronDown,
   ExternalLink,
   FolderGit2,
   MessageCircle,
@@ -8,16 +9,6 @@ import {
 import { projects } from "../projectsData";
 
 const PROJECT_IMAGE_SIZES = "(max-width: 960px) calc(100vw - 3rem), 45vw";
-
-function WindowControls() {
-  return (
-    <div className="projects-windowbar__controls" aria-hidden="true">
-      <span className="projects-windowbar__control projects-windowbar__control--close" />
-      <span className="projects-windowbar__control projects-windowbar__control--minimize" />
-      <span className="projects-windowbar__control projects-windowbar__control--maximize" />
-    </div>
-  );
-}
 
 function ProjectPreview({ project, priority }) {
   return (
@@ -95,7 +86,6 @@ function ProjectShowcase({ project, index, onOpenChat }) {
       }}
     >
       <div className="projects-windowbar">
-        <WindowControls />
         <span className="projects-windowbar__title">{project.name}</span>
         <span className="projects-windowbar__meta">{project.category}</span>
       </div>
@@ -104,7 +94,7 @@ function ProjectShowcase({ project, index, onOpenChat }) {
         <header className="project-showcase__header">
           <div>
             <h2>{project.name}</h2>
-            <p>{project.tags.join(", ")}</p>
+            <p>{project.tags.join(" · ")}</p>
           </div>
           <time>{project.year}</time>
         </header>
@@ -114,6 +104,56 @@ function ProjectShowcase({ project, index, onOpenChat }) {
             <li key={highlight}>{highlight}</li>
           ))}
         </ul>
+
+        {project.caseStudy ? (
+          <details className="group rounded-lg border border-[var(--ctp-surface0)] bg-[var(--ctp-base)] px-4 py-3 text-sm">
+            <summary
+              className="flex cursor-pointer list-none items-center justify-between gap-2 font-mono text-xs font-semibold uppercase tracking-wider focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+              style={{ color: "var(--ctp-accent)", outlineColor: "var(--ctp-accent)" }}
+            >
+              <span>Architecture &amp; engineering trade-offs</span>
+              <ChevronDown
+                size={15}
+                aria-hidden="true"
+                className="transition-transform duration-200 group-open:rotate-180"
+              />
+            </summary>
+            <dl className="mt-3 space-y-3 border-t border-[var(--ctp-surface0)] pt-3 font-sans text-xs leading-relaxed">
+              <div>
+                <dt className="font-mono uppercase tracking-wider" style={{ color: "var(--ctp-subtext0)" }}>
+                  Problem
+                </dt>
+                <dd className="mt-1" style={{ color: "var(--ctp-subtext1)" }}>
+                  {project.caseStudy.problem}
+                </dd>
+              </div>
+              <div>
+                <dt className="font-mono uppercase tracking-wider" style={{ color: "var(--ctp-subtext0)" }}>
+                  Architecture
+                </dt>
+                <dd className="mt-1 font-mono" style={{ color: "var(--ctp-text)" }}>
+                  {project.caseStudy.architecture}
+                </dd>
+              </div>
+              <div>
+                <dt className="font-mono uppercase tracking-wider" style={{ color: "var(--ctp-subtext0)" }}>
+                  Key Trade-off
+                </dt>
+                <dd className="mt-1" style={{ color: "var(--ctp-subtext1)" }}>
+                  {project.caseStudy.tradeoffs}
+                </dd>
+              </div>
+              <div>
+                <dt className="font-mono uppercase tracking-wider" style={{ color: "var(--ctp-subtext0)" }}>
+                  Outcomes
+                </dt>
+                <dd className="mt-1" style={{ color: "var(--ctp-subtext1)" }}>
+                  {project.caseStudy.outcomes}
+                </dd>
+              </div>
+            </dl>
+          </details>
+        ) : null}
 
         <dl className="project-showcase__meta">
           <div>
@@ -136,25 +176,20 @@ function ProjectShowcase({ project, index, onOpenChat }) {
 
 export function ProjectsPage({ onOpenChat }) {
   useEffect(() => {
-    const previousTitle = document.title;
-    document.title = "Projects — Aaron Arada";
-
-    return () => {
-      document.title = previousTitle;
-    };
+    document.title = "Projects — Aaron Arada | AI & Software Engineer";
   }, []);
 
   return (
-    <main className="projects-page">
+    <main id="main-content" className="projects-page">
       <section className="projects-page__inner">
         <header className="projects-hero">
           <h1>Projects</h1>
           <p className="projects-hero__output">
-            {projects.length} projects · last updated September 2026
+            {projects.length} selected AI, ML, and full-stack engineering projects
           </p>
           <div className="projects-hero__rule">
             <span>
-              <Terminal size={30} strokeWidth={1.5} aria-hidden="true" />
+              <Terminal size={26} strokeWidth={1.5} aria-hidden="true" />
             </span>
           </div>
         </header>

@@ -3,35 +3,89 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <script>
-      if (window.location.pathname === "/projects") {
-        const projectImagePreload = document.createElement("link");
-        projectImagePreload.rel = "preload";
-        projectImagePreload.as = "image";
-        projectImagePreload.href = "/images/projects/optimized/v1/kumpas-1280.avif";
-        projectImagePreload.type = "image/avif";
-        projectImagePreload.setAttribute(
-          "imagesrcset",
-          "/images/projects/optimized/v1/kumpas-640.avif 640w, /images/projects/optimized/v1/kumpas-960.avif 960w, /images/projects/optimized/v1/kumpas-1280.avif 1280w, /images/projects/optimized/v1/kumpas-1800.avif 1800w",
-        );
-        projectImagePreload.setAttribute(
-          "imagesizes",
-          "(max-width: 960px) calc(100vw - 3rem), 45vw",
-        );
-        projectImagePreload.setAttribute("fetchpriority", "high");
-        document.head.appendChild(projectImagePreload);
+    <title>Aaron Arada — AI &amp; Full-Stack Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Aaron Arada, BS Computer Science student at FEU Institute of Technology building production RAG systems, ML pipelines (KUMPAS), and full-stack developer tools (Foundry). Seeking AI Engineering &amp; SWE internships."
+    />
+    <link rel="canonical" href="https://www.aaronarada.tech/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.aaronarada.tech/" />
+    <meta property="og:title" content="Aaron Arada — AI &amp; Full-Stack Software Engineer" />
+    <meta
+      property="og:description"
+      content="BS CS student &amp; AWS Learning Club Founder building production RAG systems, ML pipelines, and developer tools."
+    />
+    <meta property="og:image" content="https://www.aaronarada.tech/images/projects/aaron-intelligence.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aaron Arada — AI &amp; Full-Stack Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="BS CS student &amp; AWS Learning Club Founder building production RAG systems, ML pipelines, and developer tools."
+    />
+    <meta name="twitter:image" content="https://www.aaronarada.tech/images/projects/aaron-intelligence.png" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "name": "Aaron Arada",
+            "alternateName": "Aaron Randolph S.D. Arada",
+            "url": "https://www.aaronarada.tech/",
+            "jobTitle": "AI & Full-Stack Software Engineer (BS CS Student)",
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "FEU Institute of Technology"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Manila",
+              "addressCountry": "PH"
+            },
+            "sameAs": [
+              "https://github.com/AaronArada11",
+              "https://www.linkedin.com/in/aaronarada/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Aaron Arada Portfolio",
+            "url": "https://www.aaronarada.tech/"
+          }
+        ]
       }
     </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"
     />
-    <title>Aaron Arada</title>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main style="max-width: 48rem; margin: 3rem auto; padding: 1.5rem; font-family: system-ui, sans-serif;">
+        <h1>Aaron Arada — AI &amp; Full-Stack Software Engineer</h1>
+        <p>3rd-year BS Computer Science student at FEU Institute of Technology and founder of AWS Learning Club – FEUTECH. Seeking AI Engineering and Software Engineering internships.</p>
+        <p>
+          <a href="https://github.com/AaronArada11">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/aaronarada/">LinkedIn</a> ·
+          <a href="/Aaron-Arada-Resume.pdf">Resume (PDF)</a> ·
+          <a href="mailto:aaronarada011@gmail.com">aaronarada011@gmail.com</a>
+        </p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

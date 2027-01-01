@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { MapPin, Moon, Sun } from "lucide-react";
 import * as mapboxgl from "mapbox-gl/esm";
 import "mapbox-gl/dist/mapbox-gl.css";
+import { useTheme } from "./useTheme";
 
 const MAP_CENTER = [120.9842, 14.5995];
 const MAPBOX_ACCESS_TOKEN = import.meta.env.VITE_MAPBOX_ACCESS_TOKEN?.trim();
@@ -24,14 +25,14 @@ function readThemeColor(element, variable, fallback) {
   return getComputedStyle(element).getPropertyValue(variable).trim() || fallback;
 }
 
-function getMapConfig(container) {
-  const themeElement = container.closest("[data-flavor]") ?? container;
+function getMapConfig(container, flavor) {
+  const themeElement = container.closest("[data-flavor]") ?? document.documentElement;
   const color = (variable, fallbackKey) =>
     readThemeColor(themeElement, variable, FALLBACK_MAP_COLORS[fallbackKey]);
 
   return {
     basemap: {
-      lightPreset: "night",
+      lightPreset: flavor === "nimbus" ? "day" : "night",
       font: "Roboto Mono",
       showAdminBoundaries: true,
       showLandmarkIconLabels: false,
@@ -78,7 +79,9 @@ function getManilaClock() {
 }
 
 export function MapCard() {
+  const { flavor, accent } = useTheme();
   const mapContainerRef = useRef(null);
+  const mapRef = useRef(null);
   const [mapStatus, setMapStatus] = useState(
     MAPBOX_ACCESS_TOKEN ? "loading" : "missing-token",
   );
@@ -98,7 +101,7 @@ export function MapCard() {
         attributionControl: true,
         center: MAP_CENTER,
         container,
-        config: getMapConfig(container),
+        config: getMapConfig(container, flavor),
         dragPan: true,
         dragRotate: false,
         pitch: 0,
@@ -109,6 +112,7 @@ export function MapCard() {
         zoom: 10.6,
       });
 
+      mapRef.current = map;
       map.dragRotate.disable();
       map.touchZoomRotate.disableRotation();
 
@@ -120,19 +124,24 @@ export function MapCard() {
       map.on("error", (event) => {
         const message = event?.error?.message?.toLowerCase() ?? "";
 
-        if (message.includes("access token") || message.includes("style")) {
+        if (message.includes("webgl")) {
+          setMapStatus("webgl-unavailable");
+        } else if (message.includes("access token") || message.includes("style")) {
           setMapStatus("error");
         }
       });
-    } catch {
-      mapErrorTimeout = window.setTimeout(() => setMapStatus("error"), 0);
+    } catch (err) {
+      const msg = String(err?.message || "").toLowerCase();
+      const nextStatus = msg.includes("webgl") ? "webgl-unavailable" : "error";
+      mapErrorTimeout = window.setTimeout(() => setMapStatus(nextStatus), 0);
     }
 
     return () => {
       window.clearTimeout(mapErrorTimeout);
+      mapRef.current = null;
       map?.remove();
     };
-  }, []);
+  }, [flavor, accent]);
 
   useEffect(() => {
     const timeId = window.setInterval(() => {
@@ -152,9 +161,7 @@ export function MapCard() {
             strokeWidth={1.8}
             style={{ color: "var(--ctp-accent)" }}
           />
-          <h2>
-            Operating from
-          </h2>
+          <h2>Operating from</h2>
         </div>
       </div>
 
@@ -167,8 +174,8 @@ export function MapCard() {
 
         {mapStatus === "missing-token" && (
           <div className="homepage-map__status" role="status">
-            <strong>Mapbox map unavailable</strong>
-            <span>Set VITE_MAPBOX_ACCESS_TOKEN to enable the live map.</span>
+            <strong>Manila, Philippines</strong>
+            <span>Interactive map disabled in this environment.</span>
           </div>
         )}
         {mapStatus === "loading" && (
@@ -176,10 +183,16 @@ export function MapCard() {
             Loading Manila map…
           </div>
         )}
+        {mapStatus === "webgl-unavailable" && (
+          <div className="homepage-map__status" role="status">
+            <strong>Manila, Philippines</strong>
+            <span>Interactive map requires WebGL hardware acceleration.</span>
+          </div>
+        )}
         {mapStatus === "error" && (
           <div className="homepage-map__status" role="status">
-            <strong>Mapbox map unavailable</strong>
-            <span>Check the public access token and try again.</span>
+            <strong>Manila, Philippines</strong>
+            <span>Interactive map is temporarily unavailable.</span>
           </div>
         )}
       </div>

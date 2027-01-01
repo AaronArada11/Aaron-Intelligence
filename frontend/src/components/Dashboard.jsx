@@ -19,7 +19,7 @@ function SectionLabel({ children }) {
   return (
     <p
       className="font-sans font-semibold uppercase tracking-widest"
-      style={{ fontSize: "0.65rem", color: "var(--ctp-accent)" }}
+      style={{ fontSize: "0.7rem", color: "var(--ctp-accent)" }}
     >
       {children}
     </p>
@@ -102,117 +102,129 @@ export function Dashboard() {
 
   return (
     <div className="homepage-dashboard">
-          {/* Theme */}
-          <Card>
-            <div className="flex items-center gap-2 mb-5">
-              <Palette  size={13} style={{ color: "var(--ctp-accent)" }} />
-              <SectionLabel>Theme</SectionLabel>
-            </div>
+      {/* Theme — spans 2 cols on tablet so no orphan cell appears */}
+      <Card className="md:col-span-2 lg:col-span-1">
+        <div className="mb-5 flex items-center gap-2">
+          <Palette size={13} aria-hidden="true" style={{ color: "var(--ctp-accent)" }} />
+          <SectionLabel>Theme</SectionLabel>
+        </div>
 
-            <ThemeSelector />
-          </Card>
+        <ThemeSelector />
+      </Card>
 
-          
+      {/* Recent Commits */}
+      <Card className="min-h-[220px] md:col-span-2">
+        <div className="mb-5 flex items-center justify-between gap-4">
+          <div className="flex min-w-0 items-center gap-2">
+            <GitCommitHorizontal size={13} aria-hidden="true" style={{ color: "var(--ctp-accent)" }} />
+            <SectionLabel>Recent Commits</SectionLabel>
+          </div>
+        </div>
 
-          {/* Recent Commits */}
-          <Card className="md:col-span-2 min-h-[220px]">
-            <div className="mb-5 flex items-center justify-between gap-4">
-              <div className="flex min-w-0 items-center gap-2">
-                <GitCommitHorizontal size={13} style={{ color: "var(--ctp-accent)" }} />
-                <SectionLabel>Recent Commits</SectionLabel>
-              </div>
-              
-            </div>
+        <div className="space-y-2">
+          {commitsStatus === "loading" && (
+            <p className="font-sans text-sm" style={{ color: "var(--ctp-subtext0)" }}>
+              Loading recent GitHub activity...
+            </p>
+          )}
 
-            <div className="space-y-2.5">
-              {commitsStatus === "loading" && (
-                <p className="font-sans text-sm" style={{ color: "var(--ctp-subtext0)" }}>
-                  Loading recent GitHub activity...
-                </p>
-              )}
+          {commitsStatus === "error" && (
+            <p className="font-sans text-sm" style={{ color: "var(--ctp-red, #f38ba8)" }}>
+              {commitsError}
+            </p>
+          )}
 
-              {commitsStatus === "error" && (
-                <p className="font-sans text-sm" style={{ color: "var(--ctp-red, #f38ba8)" }}>
-                  {commitsError}
-                </p>
-              )}
+          {commitsStatus === "ready" && commits.length === 0 && (
+            <p className="font-sans text-sm" style={{ color: "var(--ctp-subtext0)" }}>
+              No recent public commits to show.
+            </p>
+          )}
 
-              {commitsStatus === "ready" && commits.length === 0 && (
-                <p className="font-sans text-sm" style={{ color: "var(--ctp-subtext0)" }}>
-                  No recent public commits to show.
-                </p>
-              )}
-
-              {commits.slice(0, 5).map((commit) => (
-                <a
-                  key={commit.oid}
-                  href={commit.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="group grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-4 font-mono"
-                >
-                  <p
-                    className="min-w-0 truncate text-sm leading-tight"
-                    style={{ color: "var(--ctp-subtext1)" }}
-                    title={`${commit.repository}: ${commit.messageHeadline}`}
-                  >
-                    <span style={{ color: "var(--ctp-text)" }}>
-                      {shortRepositoryName(commit.repository)}:
-                    </span>{" "}
-                    <span>
-                      {commit.messageHeadline}
-                    </span>
-                  </p>
-                  <div className="flex items-baseline gap-2 text-sm">
-                    <span style={{ color: "var(--ctp-accent)" }}>
-                      +{formatStat(commit.additions)}
-                    </span>
-                    <span style={{ color: "var(--ctp-surface2)" }}>/</span>
-                    <span style={{ color: "var(--ctp-red)" }}>
-                      -{formatStat(commit.deletions)}
-                    </span>
-                  </div>
-                </a>
-              ))}
-            </div>
-
-            <div className="mt-5 flex items-center gap-5">
-              <a
-                href={`https://github.com/${githubUsername}`}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex flex-shrink-0 items-center gap-1.5 whitespace-nowrap font-mono text-sm"
-                style={{ color: "var(--ctp-accent)" }}
+          {commits.slice(0, 5).map((commit) => (
+            <a
+              key={commit.oid}
+              href={commit.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group grid min-h-7 grid-cols-[minmax(0,1fr)_auto] items-center gap-4 rounded font-mono focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+              style={{ outlineColor: "var(--ctp-accent)" }}
+            >
+              <p
+                className="min-w-0 truncate text-sm leading-tight"
+                style={{ color: "var(--ctp-subtext1)" }}
+                title={`${commit.repository}: ${commit.messageHeadline}`}
               >
-                View Aaron's GitHub profile
-                <ExternalLink size={14} />
-              </a>
-              <div className="flex h-2 min-w-0 flex-1 overflow-visible rounded-full">
+                <span style={{ color: "var(--ctp-text)" }}>
+                  {shortRepositoryName(commit.repository)}:
+                </span>{" "}
+                <span>{commit.messageHeadline}</span>
+              </p>
+              <div className="flex items-baseline gap-2 text-sm">
+                <span style={{ color: "var(--ctp-accent)" }}>
+                  +{formatStat(commit.additions)}
+                </span>
+                <span aria-hidden="true" style={{ color: "var(--ctp-surface2)" }}>/</span>
+                <span style={{ color: "var(--ctp-red)" }}>
+                  -{formatStat(commit.deletions)}
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
+
+        <div className="mt-5 flex flex-col gap-3">
+          {languageSegments.length > 0 ? (
+            <div className="space-y-2">
+              <div
+                className="flex h-2 w-full overflow-hidden rounded-full"
+                aria-hidden="true"
+              >
                 {languageSegments.map((segment, index) => (
                   <span
                     key={segment.language}
-                    className="group/language relative first:rounded-l-full last:rounded-r-full"
                     style={{
                       width: `${segment.percentage}%`,
                       background: languageSegmentColors[index % languageSegmentColors.length],
                     }}
-                  >
-                    <span
-                      className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 whitespace-nowrap rounded px-2 py-1 font-mono text-xs opacity-0 shadow-lg transition-opacity group-hover/language:opacity-100"
-                      style={{
-                        background: "var(--ctp-crust)",
-                        border: "1px solid var(--ctp-surface0)",
-                        color: "var(--ctp-text)",
-                      }}
-                    >
-                      {segment.language}: {segment.percentage}%
-                    </span>
-                  </span>
+                  />
                 ))}
               </div>
+              <ul
+                className="flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs"
+                aria-label="Recent commit languages"
+              >
+                {languageSegments.slice(0, 5).map((segment, index) => (
+                  <li
+                    key={segment.language}
+                    className="inline-flex items-center gap-1.5"
+                    style={{ color: "var(--ctp-subtext1)" }}
+                  >
+                    <span
+                      className="h-2 w-2 rounded-full"
+                      style={{
+                        background: languageSegmentColors[index % languageSegmentColors.length],
+                      }}
+                      aria-hidden="true"
+                    />
+                    {segment.language} {segment.percentage}%
+                  </li>
+                ))}
+              </ul>
             </div>
-          </Card>
+          ) : null}
 
+          <a
+            href={`https://github.com/${githubUsername}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-8 w-fit items-center gap-1.5 whitespace-nowrap font-mono text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            style={{ color: "var(--ctp-accent)", outlineColor: "var(--ctp-accent)" }}
+          >
+            View Aaron&apos;s GitHub profile
+            <ExternalLink size={14} aria-hidden="true" />
+          </a>
+        </div>
+      </Card>
     </div>
   );
 }

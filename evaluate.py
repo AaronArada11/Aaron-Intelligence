@@ -128,8 +128,13 @@ class HttpChatClient(ChatClient):
         run_number: int,
         question_number: int,
     ) -> tuple[int, dict[str, Any], dict[str, str]]:
+        headers = {}
+        eval_secret = os.getenv("EVAL_API_SECRET", "").strip()
+        if eval_secret:
+            headers["X-Eval-Secret"] = eval_secret
         response = self.session.post(
             self.url,
+            headers=headers,
             json={
                 "message": question,
                 "include_metrics": True,
@@ -160,8 +165,13 @@ class InProcessChatClient(ChatClient):
         run_number: int,
         question_number: int,
     ) -> tuple[int, dict[str, Any], dict[str, str]]:
+        headers = {}
+        eval_secret = os.getenv("EVAL_API_SECRET", "").strip()
+        if eval_secret:
+            headers["X-Eval-Secret"] = eval_secret
         response = self.client.post(
             "/chat",
+            headers=headers,
             json={
                 "message": question,
                 "include_metrics": True,

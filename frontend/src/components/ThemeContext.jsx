@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { ThemeContext } from "./themeContextCore";
-import { accentList, flavors } from "../themeTokens";
+import { accentList, flavors, getOnAccentColor } from "../themeTokens";
 
 const THEME_STORAGE_KEY = "aaron-intelligence-theme:v1";
 const DEFAULT_THEME = { flavor: "neptune", accent: "green" };
@@ -44,9 +44,26 @@ export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(loadThemePreference);
   const { flavor, accent } = theme;
 
+  const colors = flavors[flavor];
+  const accentColor = colors[accent];
+  const onAccentColor = getOnAccentColor(accentColor);
+
   useEffect(() => {
     saveThemePreference(theme);
   }, [theme]);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    root.dataset.flavor = flavor;
+    root.style.colorScheme = flavor === "nimbus" ? "light" : "dark";
+    Object.entries(colors).forEach(([k, v]) => {
+      root.style.setProperty(`--ctp-${k}`, v);
+    });
+    root.style.setProperty("--ctp-accent", accentColor);
+    root.style.setProperty("--ctp-on-accent", onAccentColor);
+    document.body.style.backgroundColor = colors.base;
+    document.body.style.color = colors.text;
+  }, [accentColor, colors, flavor, onAccentColor]);
 
   const contextValue = useMemo(
     () => ({
@@ -66,18 +83,20 @@ export function ThemeProvider({ children }) {
     [accent, flavor],
   );
 
-  const colors = flavors[flavor];
-  const accentColor = colors[accent];
-
   const style = Object.entries(colors).reduce((acc, [k, v]) => {
     acc[`--ctp-${k}`] = v;
     return acc;
   }, {});
   style["--ctp-accent"] = accentColor;
+  style["--ctp-on-accent"] = onAccentColor;
 
   return (
     <ThemeContext.Provider value={contextValue}>
-      <div style={{ ...style, background: "var(--ctp-base)", color: "var(--ctp-text)" }} className="min-h-screen font-sans" data-flavor={flavor}>
+      <div
+        style={{ ...style, background: "var(--ctp-base)", color: "var(--ctp-text)" }}
+        className="min-h-screen font-sans"
+        data-flavor={flavor}
+      >
         {children}
       </div>
     </ThemeContext.Provider>

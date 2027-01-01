@@ -15,14 +15,12 @@ Aaron works primarily with Python and JavaScript/TypeScript but also has experie
 ## What AI projects has Aaron worked on?
 
 Aaron has worked on:
-- Mirror Mentor
-- Scriptorium
-- Aaron Intelligence
+- Aaron Intelligence (Gemini + Supabase pgvector RAG portfolio chatbot with Langfuse observability)
+- KUMPAS (real-time Filipino Sign Language recognition using MediaPipe + LSTM deep learning)
+- Mirror Mentor (AI-powered journaling and self-reflection app using Gemini API)
+- Scriptorium (AI-assisted reading and study platform)
 
-These projects involve AI integration using Google's Gemini API.
-
-- AlgoVisualizer
-- Foundry
+He has also built full-stack software engineering projects including Foundry (extensible 6-tool developer utility web app) and AlgoVisualizer.
 
 ---
 

@@ -3,7 +3,6 @@ import {
   Award,
   Bot,
   CalendarDays,
-  Image,
   MapPin,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
@@ -11,6 +10,25 @@ import BounceCards from "./BounceCards";
 import Stack from "./Stack";
 
 
+
+const leadershipRoles = [
+  {
+    role: "Founder & Lead",
+    organization: "AWS Learning Club – FEUTECH",
+    period: "2025 – Present",
+    summary:
+      "Founded the campus AWS Learning Club at FEU Institute of Technology to foster cloud architecture literacy, hands-on AWS labs, and student technical workshops.",
+    tags: ["AWS", "Cloud Computing", "Community Leadership"],
+  },
+  {
+    role: "Active Member & Hackathon Team Lead",
+    organization: "FEU Tech ACM Student Chapter",
+    period: "2024 – Present",
+    summary:
+      "Led and contributed to competitive AI/ML hackathon builds including Mirror Mentor (4th place, ACM Developers Week) and KUMPAS (ACM TechSprint: Asteria 2026).",
+    tags: ["Hackathons", "AI/ML", "Team Engineering"],
+  },
+];
 
 const education = [
   {
@@ -249,6 +267,10 @@ function ProfilePhotoStack() {
           <img
             src={photo.src || profilePlaceholder(photo.label, index)}
             alt={photo.alt}
+            width={420}
+            height={420}
+            loading={index === 0 ? "eager" : "lazy"}
+            decoding="async"
             className="pointer-events-none h-full w-full object-cover"
           />
         </div>
@@ -304,11 +326,11 @@ function EventsSection() {
 
   return (
     <section className="px-6 pb-16 sm:px-8 lg:pb-20">
-      <div className="mx-auto max-w-5xl space-y-6">
+      <div className="mx-auto max-w-6xl space-y-6">
         <SectionIntro
           title="Events and community"
         >
-          Browse conferences, meetups, and learning events I've attended. Select a photo to see the event details.
+          Browse conferences, meetups, and learning events I&apos;ve attended. Hover or focus a photo to preview event details.
         </SectionIntro>
 
         <div className="flex min-h-[19rem] items-center justify-center overflow-visible py-6 sm:min-h-[23rem] sm:py-8 lg:min-h-[26rem]">
@@ -339,7 +361,7 @@ function SchoolLogoHoverPanel({ item }) {
 
   return (
     <div
-      className="pointer-events-none absolute inset-y-0 right-0 z-30 w-2/3 translate-x-full overflow-hidden opacity-0 transition duration-700 ease-out group-hover:translate-x-0 group-hover:opacity-100 sm:w-1/2"
+      className="pointer-events-none absolute inset-y-0 right-0 z-0 w-1/3 overflow-hidden opacity-0 transition duration-500 ease-out group-hover:opacity-15"
       aria-hidden="true"
     >
       {logoImage ? (
@@ -347,41 +369,11 @@ function SchoolLogoHoverPanel({ item }) {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage: `url(${logoImage})`,
-            maskImage: "linear-gradient(to right, black 0%, black 86%, transparent 100%)",
-            WebkitMaskImage: "linear-gradient(to right, black 0%, black 86%, transparent 100%)",
+            maskImage: "linear-gradient(to left, black 0%, transparent 100%)",
+            WebkitMaskImage: "linear-gradient(to left, black 0%, transparent 100%)",
           }}
         />
-      ) : (
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(135deg, var(--ctp-mantle), var(--ctp-base) 55%, var(--ctp-crust))",
-          }}
-        />
-      )}
-      <div
-        className="absolute inset-0"
-        style={{
-          background:
-            "linear-gradient(to right, color-mix(in srgb, var(--ctp-mantle) 10%, transparent), color-mix(in srgb, var(--ctp-mantle) 16%, transparent), transparent)",
-        }}
-      />
-      <div className="relative flex h-full items-center justify-center">
-        <div
-          className="flex h-24 w-24 items-center justify-center rounded-xl p-4 shadow-lg transition duration-500 group-hover:scale-105"
-          style={{
-            background: "color-mix(in srgb, var(--ctp-surface0) 86%, transparent)",
-            border: "1px solid var(--ctp-surface1)",
-          }}
-        >
-          {logoImage ? (
-            <img src={logoImage} alt="" className="max-h-full max-w-full object-contain drop-shadow" />
-          ) : (
-            <Image size={28} style={{ color: "var(--ctp-accent)" }} />
-          )}
-        </div>
-      </div>
+      ) : null}
     </div>
   );
 }
@@ -437,21 +429,33 @@ function EducationCard({ item }) {
   );
 }
 
-export function AboutPage({ onOpenChat }) {
+export function AboutPage({ onOpenChat, onNavigate }) {
+  useEffect(() => {
+    document.title = "About — Aaron Arada | AI & Software Engineer";
+  }, []);
+
+  const handleBackHome = (event) => {
+    if (!onNavigate) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    onNavigate("/");
+  };
+
   return (
-    <main style={{ background: "var(--ctp-base)" }}>
+    <main id="main-content" style={{ background: "var(--ctp-base)" }}>
       <section className="px-6 py-12 sm:px-8 sm:py-16 lg:py-20">
-        <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
+        <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
           <div className="space-y-8">
             <a
               href="/"
+              onClick={handleBackHome}
               className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--ctp-surface1)] px-4 py-2 font-sans text-sm font-medium transition-colors hover:border-[var(--ctp-accent)] hover:bg-[var(--ctp-surface0)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
               style={{
                 color: "var(--ctp-text)",
                 outlineColor: "var(--ctp-accent)",
               }}
             >
-              <ArrowLeft size={15} />
+              <ArrowLeft size={15} aria-hidden="true" />
               Back home
             </a>
 
@@ -460,7 +464,7 @@ export function AboutPage({ onOpenChat }) {
                 className="max-w-3xl font-sans font-bold leading-tight text-balance"
                 style={{
                   color: "var(--ctp-text)",
-                  fontSize: "clamp(2rem, 5vw, 3.15rem)",
+                  fontSize: "clamp(2rem, 5vw, 3rem)",
                 }}
               >
                 About Me
@@ -469,10 +473,10 @@ export function AboutPage({ onOpenChat }) {
                 className="max-w-2xl font-sans text-base leading-relaxed text-pretty"
                 style={{ color: "var(--ctp-subtext1)", lineHeight: "1.75" }}
               >
-               I'm Aaron Arada, a computer science student in Manila focused on AI and full-stack development. I build tools that make complex ideas easier to understand and use, and I update this portfolio as my work evolves.
-              <br />
-              <br />
-              Outside software, I play Valorant, Counter-Strike 2, and Hogwarts Legacy. Away from my desk, I enjoy billiards and photography. I like challenges that sharpen both my technical judgment and the way I work with people.
+                I&apos;m Aaron Arada, a 3rd-year BS Computer Science student at FEU Institute of Technology pursuing AI engineering and software engineering internships (Remote / Hybrid). My work focuses on production RAG pipelines, applied machine learning, and reliable backend APIs.
+                <br />
+                <br />
+                Outside coursework, I founded AWS Learning Club – FEUTECH and actively build with the FEU Tech ACM Student Chapter. Away from my desk, I enjoy billiards, photography, and competitive gaming.
               </p>
             </div>
 
@@ -483,7 +487,42 @@ export function AboutPage({ onOpenChat }) {
       </section>
 
       <section className="px-6 pb-16 sm:px-8 lg:pb-20">
-        <div className="mx-auto max-w-5xl space-y-6">
+        <div className="mx-auto max-w-6xl space-y-6">
+          <SectionIntro title="Leadership &amp; Organizations">
+            Technical communities I&apos;ve founded, led, and shipped hackathon projects with.
+          </SectionIntro>
+
+          <div className="grid gap-5 md:grid-cols-2">
+            {leadershipRoles.map((item) => (
+              <TerminalPanel key={item.organization} className="space-y-4">
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <h3 className="font-sans text-lg font-semibold" style={{ color: "var(--ctp-text)" }}>
+                      {item.organization}
+                    </h3>
+                    <p className="font-mono text-xs" style={{ color: "var(--ctp-accent)" }}>
+                      {item.role}
+                    </p>
+                  </div>
+                  <span
+                    className="rounded-full px-3 py-1 font-sans text-xs font-medium"
+                    style={{ background: "var(--ctp-surface0)", color: "var(--ctp-subtext1)" }}
+                  >
+                    {item.period}
+                  </span>
+                </div>
+                <p className="font-sans text-sm leading-relaxed" style={{ color: "var(--ctp-subtext1)" }}>
+                  {item.summary}
+                </p>
+                <TagList tags={item.tags} />
+              </TerminalPanel>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="px-6 pb-16 sm:px-8 lg:pb-20">
+        <div className="mx-auto max-w-6xl space-y-6">
           <SectionIntro
             title="Education"
           >
@@ -501,7 +540,7 @@ export function AboutPage({ onOpenChat }) {
       <EventsSection />
 
       <section className="px-6 pb-16 sm:px-8 lg:pb-20">
-        <div className="mx-auto grid max-w-5xl gap-6 lg:grid-cols-[18rem_minmax(0,1fr)]">
+        <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[18rem_minmax(0,1fr)]">
           <SectionIntro
             title="Certifications"
           >
@@ -557,7 +596,7 @@ export function AboutPage({ onOpenChat }) {
 
       <section className="px-6 pb-20 sm:px-8">
         <div
-          className="mx-auto flex max-w-5xl flex-col gap-5 rounded-lg p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6"
+          className="mx-auto flex max-w-6xl flex-col gap-5 rounded-lg p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6"
           style={{
             background: "var(--ctp-crust)",
             border: "1px solid var(--ctp-surface0)",

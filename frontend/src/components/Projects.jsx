@@ -1,7 +1,7 @@
 import { ExternalLink, FolderGit2, MessageCircle } from "lucide-react";
 import { projects } from "../projectsData";
 
-const FEATURED_PROJECTS = projects.slice(0, 2);
+const FEATURED_PROJECTS = projects.slice(0, 3);
 const PROJECT_IMAGE_SIZES =
   "(max-width: 699px) calc(100vw - 3rem), (max-width: 1024px) calc(50vw - 3.5rem), 28rem";
 
@@ -13,8 +13,8 @@ function FeaturedProjectCard({ project, index, onOpenChat }) {
     <div
       className="homepage-project-card__parallax scroll-parallax scroll-parallax-card"
       style={{
-        "--parallax-distance": index === 0 ? "44px" : "62px",
-        "--parallax-end": index === 0 ? "-10px" : "-16px",
+        "--parallax-distance": index === 0 ? "40px" : "56px",
+        "--parallax-end": index === 0 ? "-8px" : "-14px",
       }}
     >
       <article
@@ -22,13 +22,8 @@ function FeaturedProjectCard({ project, index, onOpenChat }) {
         style={{ "--project-accent": project.previewColor }}
       >
         <div className="homepage-project-card__windowbar">
-          <div className="homepage-project-card__traffic-lights" aria-hidden="true">
-            <span className="homepage-project-card__traffic-light homepage-project-card__traffic-light--close" />
-            <span className="homepage-project-card__traffic-light homepage-project-card__traffic-light--minimize" />
-            <span className="homepage-project-card__traffic-light homepage-project-card__traffic-light--maximize" />
-          </div>
           <span className="homepage-project-card__window-path">
-             
+            {project.category}
           </span>
           <span className="homepage-project-card__year">{project.year}</span>
         </div>
@@ -108,7 +103,14 @@ function FeaturedProjectCard({ project, index, onOpenChat }) {
   );
 }
 
-export function Projects({ onOpenChat }) {
+export function Projects({ onOpenChat, onNavigate }) {
+  const handleAllProjectsClick = (event) => {
+    if (!onNavigate) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    onNavigate("/projects");
+  };
+
   return (
     <section
       id="projects"
@@ -117,18 +119,19 @@ export function Projects({ onOpenChat }) {
     >
       <div className="homepage-projects__inner mx-auto max-w-6xl">
         <div className="scroll-parallax scroll-parallax-soft mb-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-          <h1
+          <h2
             className="font-sans text-2xl font-semibold tracking-tight sm:text-3xl"
             style={{ color: "var(--ctp-text)" }}
           >
-            Projects
-          </h1>
+            Featured Projects
+          </h2>
           <a
             href="/projects"
-            className="transition-opacity hover:opacity-70"
-            style={{ color: "var(--ctp-subtext1)" }}
+            onClick={handleAllProjectsClick}
+            className="inline-flex min-h-9 items-center transition-opacity hover:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            style={{ color: "var(--ctp-subtext1)", outlineColor: "var(--ctp-accent)" }}
           >
-            View all projects →
+            View all {projects.length} projects &amp; case studies →
           </a>
         </div>
 

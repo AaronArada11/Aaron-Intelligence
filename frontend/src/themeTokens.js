@@ -1,14 +1,15 @@
 export const flavors = {
   nimbus: {
-    base: "#e7eaf0", mantle: "#dfe3eb", crust: "#d6dbe5",
-    text: "#4c4f69", subtext1: "#5c5f77", subtext0: "#6c6f85",
-    overlay2: "#7c7f93", overlay1: "#8c8fa1", overlay0: "#9ca0b0",
-    surface2: "#acb0be", surface1: "#bcc0cc", surface0: "#ccd0da",
-    rosewater: "#dc8a78", flamingo: "#dd7878", pink: "#ea76cb",
-    mauve: "#8839ef", red: "#d20f39", maroon: "#e64553",
-    peach: "#fe640b", yellow: "#df8e1d", green: "#40a02b",
-    teal: "#179299", sky: "#04a5e5", sapphire: "#209fb5",
-    blue: "#1e66f5", lavender: "#7287fd",
+    // Horizon Light — tuned for WCAG 2.2 AA (>= 4.5:1) on base, mantle, and surface0
+    base: "#edf0f5", mantle: "#e3e7ef", crust: "#d7dce6",
+    text: "#1f2433", subtext1: "#333a4f", subtext0: "#475069",
+    overlay2: "#4f5870", overlay1: "#576078", overlay0: "#636d85",
+    surface2: "#9aa3b5", surface1: "#b4bccb", surface0: "#cfd5e1",
+    rosewater: "#8c3b2b", flamingo: "#962d2d", pink: "#911f74",
+    mauve: "#6222b8", red: "#a80d2e", maroon: "#9e1f30",
+    peach: "#9e3d00", yellow: "#7d4f00", green: "#1f6b18",
+    teal: "#0c6368", sky: "#025d82", sapphire: "#0e5e70",
+    blue: "#1549b8", lavender: "#3645b8",
   },
   sage: {
     base: "#14241B", mantle: "#0E1C14", crust: "#09130D",
@@ -49,3 +50,17 @@ export const accentList = [
   "rosewater", "pink", "flamingo", "mauve", "peach", "red", "maroon", "lavender", "yellow", "green", "teal", "sky", "sapphire", "blue"
 ];
 
+export function getOnAccentColor(hex) {
+  if (typeof hex !== "string" || !hex.startsWith("#") || hex.length !== 7) {
+    return "#0d1310";
+  }
+  const toLinear = (channel) => {
+    const s = channel / 255;
+    return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+  };
+  const r = toLinear(parseInt(hex.slice(1, 3), 16));
+  const g = toLinear(parseInt(hex.slice(3, 5), 16));
+  const b = toLinear(parseInt(hex.slice(5, 7), 16));
+  const luminance = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  return luminance > 0.32 ? "#0d1310" : "#ffffff";
+}

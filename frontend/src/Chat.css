@@ -77,31 +77,31 @@
 }
 
 .chat-shell {
-  right: 1rem;
-  bottom: 1rem;
-  width: 20rem;
-  height: min(510px, calc(100vh - 2rem));
+  right: 0.75rem;
+  bottom: 0.75rem;
+  width: min(22rem, calc(100vw - 1.5rem));
+  height: min(520px, calc(100dvh - 1.5rem));
 }
 
 .chat-empty-state {
   min-height: 100%;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .chat-intro-message {
   display: grid;
   justify-items: center;
-  gap: 0.7rem;
+  gap: 0.45rem;
   width: min(100%, 34rem);
   margin: 0 auto;
-  padding: 1rem 0.75rem 0.5rem;
+  padding: 0.35rem 0.5rem 0.25rem;
   color: var(--ctp-text);
   text-align: center;
 }
 
 .chat-intro-message__icon {
-  width: 3.5rem;
-  height: 3.5rem;
+  width: 3rem;
+  height: 3rem;
   overflow: hidden;
   border: 1px solid var(--ctp-surface0);
   border-radius: 999px;
@@ -113,8 +113,8 @@
 .chat-intro-message__title {
   margin: 0;
   color: var(--ctp-text);
-  font-size: clamp(1.15rem, 2vw, 1.45rem);
-  font-weight: 500;
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  font-weight: 600;
   line-height: 1.25;
 }
 
@@ -122,17 +122,15 @@
   max-width: 34ch;
   margin: 0;
   color: var(--ctp-subtext1);
-  font-size: 0.95rem;
-  line-height: 1.55;
+  font-size: 0.85rem;
+  line-height: 1.45;
 }
 
 .chat-suggestions {
   display: grid;
-  gap: 0.5rem;
-  margin: 0.25rem 0 0;
+  gap: 0.4rem;
+  margin: 0.15rem auto 0;
   width: min(100%, 34rem);
-  margin-right: auto;
-  margin-left: auto;
 }
 
 .chat-suggestions__label {
@@ -140,27 +138,27 @@
   color: var(--ctp-subtext1);
   font-family: var(--font-code);
   font-size: 0.7rem;
-  line-height: 1.4;
+  line-height: 1.3;
   text-align: center;
 }
 
 .chat-suggestions__list {
   display: grid;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .chat-suggestion {
   display: flex;
   width: 100%;
-  min-height: 2.75rem;
+  min-height: 2.45rem;
   align-items: center;
-  padding: 0.65rem 0.8rem;
+  padding: 0.5rem 0.75rem;
   border: 1px solid var(--ctp-surface1);
   border-radius: 0.65rem;
   background: var(--ctp-base);
   color: var(--ctp-text);
-  font-size: 0.9rem;
-  line-height: 1.4;
+  font-size: 0.82rem;
+  line-height: 1.35;
   text-align: left;
   transition:
     border-color 150ms ease,
